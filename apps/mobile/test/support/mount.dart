@@ -180,6 +180,8 @@ Future<void> loadFonts() async {
     }
     await loader.load();
   }
+  // The fonts-changed message schedules a frame that has to run before the test ends.
+  await TestWidgetsFlutterBinding.instance.pump();
 }
 
 /// Firebase without a network: [onSignIn] decides what happens with each attempt.

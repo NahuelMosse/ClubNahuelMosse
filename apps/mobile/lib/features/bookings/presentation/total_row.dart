@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+
 import '../../../common/price_format.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../../theme/theme.dart';

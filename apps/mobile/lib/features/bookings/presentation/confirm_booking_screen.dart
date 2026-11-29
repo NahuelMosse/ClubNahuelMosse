@@ -77,9 +77,8 @@ class _ConfirmBookingScreenState extends State<ConfirmBookingScreen> {
       setState(() => _sending = false);
       await showTimeSlotTaken(
         context,
-        AppLocalizations.of(
-          context,
-        ).bookingTaken(shortDay(e.date), e.end, e.space.number, e.start),
+        AppLocalizations.of(context)
+            .bookingTaken(shortDay(e.date), e.end, e.space.number, e.start),
       );
       if (mounted) _goBack(ConfirmResult.taken);
       return;

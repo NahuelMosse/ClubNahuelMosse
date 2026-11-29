@@ -67,10 +67,8 @@ class SpacesRepository {
     );
     final r = await _get(query.toString());
     if (r.code == 422) throw SpaceRejected(fieldErrors(r.body));
-    if (r.body case {
-      'name': final String n,
-      'number': final int number,
-    } when r.code == 200) {
+    if (r.body case {'name': final String n, 'number': final int number}
+        when r.code == 200) {
       return (n, number);
     }
     throw ServerError(r.code);

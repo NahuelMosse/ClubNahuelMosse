@@ -57,9 +57,8 @@ Future<void> deactivate(
     }
     switch (result) {
       case DeactivationResult.done:
-        ScaffoldMessenger.of(
-          context,
-        ).showSnackBar(SnackBar(content: Text(success)));
+        ScaffoldMessenger.of(context)
+            .showSnackBar(SnackBar(content: Text(success)));
         if (returnTo case final route?) context.go(route);
         return;
       case DeactivationResult.gone:
