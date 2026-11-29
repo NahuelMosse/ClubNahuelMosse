@@ -32,7 +32,9 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
-  generate: true
+  # gen-l10n would emit the delegates of flutter_localizations, which the material_ui widgets do not read:
+  # lib/l10n/app_localizations.dart is kept by hand with the delegates of material_ui and cupertino_ui.
+  generate: false
   assets:
     - assets/imagenes/
     - assets/imagenes/sedes/
