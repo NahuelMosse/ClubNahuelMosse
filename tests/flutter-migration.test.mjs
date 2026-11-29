@@ -49,8 +49,11 @@ test('the localization delegates come from material_ui and cupertino_ui, kept by
 });
 
 test('the constructors take their private fields as named parameters @CI-03-S2 @CI-03-ASM-06', () => {
-  const pairs = /_(api|session|appearance|center|repository) = (api|session|appearance|center|repository)/;
-  const offenders = globSync('lib/**/*.dart', { cwd: mobile }).filter((file) => pairs.test(readFileSync(join(mobile, file), 'utf8')));
+  const pairs = ['api', 'session', 'appearance', 'center', 'repository'].map((name) => `_${name} = ${name}`);
+  const offenders = globSync('lib/**/*.dart', { cwd: mobile }).filter((file) => {
+    const text = readFileSync(join(mobile, file), 'utf8');
+    return pairs.some((pair) => text.includes(pair));
+  });
   assert.deepEqual(offenders, []);
 });
 
