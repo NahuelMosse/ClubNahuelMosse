@@ -101,7 +101,7 @@ jobs:
       - run: git diff pubspec.lock pubspec.yaml | head -60
       - run: flutter analyze
       # The frozen scenarios keep the format they were committed with: only lib is checked.
-      - run: dart format lib && git diff -- lib | head -400
+      - run: dart format lib && git diff -- lib
         continue-on-error: true
       - name: Flutter test
         run: |
