@@ -79,7 +79,7 @@ test('the current docs name the Dart of the app SDK floor @CI-03-ASM-05', () => 
 
 test('the font helper of the tests pumps the binding after loading the fonts @CI-03-ASM-08', () => {
   const mount = read('apps', 'mobile', 'test', 'support', 'mount.dart');
-  assert.match(mount, /await loader\.load\(\);\n {2}\}\n.*\n {2}if \(TestWidgetsFlutterBinding\.instance\.inTest\) \{\n {4}await TestWidgetsFlutterBinding\.instance\.pump\(\);\n {2}\}/);
+  assert.match(mount, /await loader\.load\(\);\n {2}\}\n.*\n {2}if \(TestWidgetsFlutterBinding\.instance\.inTest\) \{\n(?:.*\n)*? {4}await TestWidgetsFlutterBinding\.instance\.runAsync\([^;]*\);\n {4}await TestWidgetsFlutterBinding\.instance\.pump\(\);\n {2}\}/);
 });
 
 test('the routes keep the case sensitive default of go_router 18 @CI-03-ASM-09', () => {

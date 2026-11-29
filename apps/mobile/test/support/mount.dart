@@ -180,8 +180,12 @@ Future<void> loadFonts() async {
     }
     await loader.load();
   }
-  // The fonts-changed message schedules a frame that has to run before the test ends.
   if (TestWidgetsFlutterBinding.instance.inTest) {
+    // The fonts-changed message arrives after load() returns and schedules a frame: let it
+    // arrive and run that frame, or the test ends with a pending callback.
+    await TestWidgetsFlutterBinding.instance.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 20)),
+    );
     await TestWidgetsFlutterBinding.instance.pump();
   }
 }
