@@ -34,13 +34,12 @@ class ReasonField extends StatelessWidget {
         minLines: 3,
         maxLines: 5,
         maxLength: maxLength,
-        buildCounter:
-            (
-              context, {
-              required currentLength,
-              required isFocused,
-              required maxLength,
-            }) => null,
+        buildCounter: (
+          context, {
+          required currentLength,
+          required isFocused,
+          required maxLength,
+        }) => null,
         keyboardType: TextInputType.multiline,
         textCapitalization: TextCapitalization.sentences,
         onChanged: onChanged,
