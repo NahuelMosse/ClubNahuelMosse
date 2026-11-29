@@ -1,0 +1,28 @@
+{
+  "size": "large",
+  "review": "low",
+  "lenses": [],
+  "modules": [],
+  "signals": [
+    "ci",
+    "docs"
+  ],
+  "words": [],
+  "files": [
+    ".github/workflows/ci.yml",
+    "apps/mobile/pubspec.yaml",
+    "apps/mobile/pubspec.lock",
+    "tests/flutter-migration.test.mjs",
+    "tests/ci.test.mjs",
+    "tests/flutter-sdk.test.mjs",
+    "apps/mobile/README.md",
+    "docs/technical/architecture.md",
+    "docs/technical/system-design.md",
+    "apps/mobile/lib/**/*.dart",
+    "apps/mobile/analysis_options.yaml",
+    "apps/mobile/test/**/*.dart",
+    "apps/mobile/integration_test/**/*.dart",
+    "(none)"
+  ],
+  "tasks": 5
+}
