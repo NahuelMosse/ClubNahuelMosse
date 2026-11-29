@@ -30,9 +30,7 @@ String _query(HistoryFilters filters) {
 
 /// The global booking history (CU-14), for an administrator only.
 class BookingHistory {
-  BookingHistory({required ApiClient api, required TokenSource session})
-    : _api = api,
-      _session = session;
+  BookingHistory({required this._api, required this._session});
 
   final ApiClient _api;
   final TokenSource _session;

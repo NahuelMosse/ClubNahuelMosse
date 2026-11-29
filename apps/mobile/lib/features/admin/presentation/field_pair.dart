@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../../theme/tokens.dart';
 
 /// Two fields side by side, like the prototype; on a small phone their values do not fit

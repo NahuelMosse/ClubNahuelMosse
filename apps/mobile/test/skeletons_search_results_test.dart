@@ -2,8 +2,8 @@ import 'package:clubnahuelmosse/common/button.dart';
 import 'package:clubnahuelmosse/common/selector.dart';
 import 'package:clubnahuelmosse/features/venues/presentation/space_card.dart';
 import 'package:clubnahuelmosse/features/venues/presentation/space_card_skeleton.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'support/admin.dart';
 import 'support/held_api.dart';

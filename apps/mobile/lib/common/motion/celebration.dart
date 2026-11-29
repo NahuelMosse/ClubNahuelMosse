@@ -3,7 +3,7 @@
 // kit-shape: the widget and its State are a single Flutter piece
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../theme/tokens.dart';
 import 'fade_in.dart';

@@ -2,7 +2,7 @@
 // kit-shape: a widget with its private parts kept together.
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Durations and curves of the app's motion. Each animation runs once, with its own
 /// `AnimationController`, and with reduced motion it shows its final state.

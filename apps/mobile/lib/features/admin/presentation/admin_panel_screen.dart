@@ -2,8 +2,8 @@
 // kit-shape: the widget and its State are a single Flutter piece
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../common/bottom_bar.dart';
 import '../../../l10n/app_localizations.dart';

@@ -11,12 +11,11 @@ import 'package:clubnahuelmosse/features/admin/presentation/deactivation_dialogs
 import 'package:clubnahuelmosse/common/selector.dart';
 import 'package:clubnahuelmosse/common/clock.dart';
 import 'package:clubnahuelmosse/theme/theme.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'my_bookings_test.dart' show bookingJson;
 import 'support/admin.dart';

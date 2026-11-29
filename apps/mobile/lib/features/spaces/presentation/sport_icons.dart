@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The icon of each sport of the catalog, on the cards and in the filters.
 IconData sportIcon(String sport) => switch (sport) {

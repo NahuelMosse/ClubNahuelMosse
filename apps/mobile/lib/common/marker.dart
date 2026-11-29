@@ -2,7 +2,7 @@
 // kit-shape: a widget with its private parts kept together.
 import 'dart:ui' show ImageFilter;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../theme/theme.dart';
 import '../theme/tokens.dart';

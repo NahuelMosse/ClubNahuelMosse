@@ -2,9 +2,9 @@ import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:clubnahuelmosse/theme/theme.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart' hide testWidgets;
 import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../my_bookings_test.dart' show bookingJson;
 import '../support/mount.dart';

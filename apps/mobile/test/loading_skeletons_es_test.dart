@@ -2,8 +2,8 @@ import 'package:clubnahuelmosse/common/app_language.dart';
 import 'package:clubnahuelmosse/common/skeleton.dart';
 import 'package:clubnahuelmosse/l10n/app_localizations.dart';
 import 'package:clubnahuelmosse/theme/theme.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Mounts [shape] with the app's translation delegates, in Spanish.
 Future<void> _shape(

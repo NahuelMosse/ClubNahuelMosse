@@ -4,7 +4,7 @@ publish_to: 'none'
 version: 0.1.0+1
 
 environment:
-  sdk: ^3.11.0
+  sdk: ^3.13.0
 
 dependencies:
   flutter:
@@ -13,12 +13,14 @@ dependencies:
     sdk: flutter
   clock: ^1.1.2
   http: ^1.2.2
-  go_router: ^14.3.0
+  cupertino_ui: ^1.1.6
+  go_router: ^18.1.4
   intl: any
-  firebase_core: ^4.15.2
-  firebase_auth: ^6.7.1
+  material_ui: ^1.11.0
+  firebase_core: ^5.2.0
+  firebase_auth: ^7.1.0
   shared_preferences: ^2.5.6
-  firebase_messaging: ^16.7.1
+  firebase_messaging: ^17.1.0
 
 dev_dependencies:
   flutter_test:
@@ -30,7 +32,9 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
-  generate: true
+  # gen-l10n would emit the delegates of flutter_localizations, which the material_ui widgets do not read:
+  # lib/l10n/app_localizations.dart is kept by hand with the delegates of material_ui and cupertino_ui.
+  generate: false
   assets:
     - assets/imagenes/
     - assets/imagenes/sedes/

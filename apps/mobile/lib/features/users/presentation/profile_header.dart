@@ -1,5 +1,5 @@
 // kit-boundary: uses the domain types of another feature directly; features export no public index yet.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../common/avatar.dart';
 import '../../../common/member_profile.dart';

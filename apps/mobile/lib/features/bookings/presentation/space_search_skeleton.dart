@@ -1,6 +1,6 @@
 // kit-shape: a widget with its private parts kept together.
 // kit-boundary: reuses the space card skeleton of venues for the search results; features export no public index yet.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../common/skeleton.dart';
 import '../../../theme/tokens.dart';

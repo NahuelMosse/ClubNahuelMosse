@@ -1,5 +1,5 @@
 // kit-shape: the widget and its State are a single Flutter piece
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../common/button.dart';
 import '../../../common/dates.dart';

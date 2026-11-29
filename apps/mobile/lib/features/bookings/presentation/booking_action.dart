@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A button of the card, which says which booking it belongs to.
 class BookingAction extends StatelessWidget {

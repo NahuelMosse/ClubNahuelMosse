@@ -4,8 +4,8 @@ import 'package:clubnahuelmosse/common/clock.dart';
 import 'package:clubnahuelmosse/common/date_format.dart';
 import 'package:clubnahuelmosse/common/price_format.dart';
 import 'package:clubnahuelmosse/theme/theme.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'interface_accessible_test.dart' show contrast;
 import 'support/mount.dart';

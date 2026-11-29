@@ -2,8 +2,8 @@ import 'dart:math' as math;
 
 import 'package:clubnahuelmosse/common/error_dialog.dart';
 import 'package:clubnahuelmosse/theme/tokens.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The WCAG contrast between two opaque colors.
 double contrast(Color a, Color b) {

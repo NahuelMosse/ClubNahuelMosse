@@ -4,8 +4,8 @@ import 'package:clubnahuelmosse/features/notifications/data/notifications_reposi
 import 'package:clubnahuelmosse/features/notifications/presentation/notification_center.dart';
 import 'package:clubnahuelmosse/features/session/domain/profile.dart';
 import 'package:clubnahuelmosse/features/session/presentation/session.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../my_bookings_test.dart' show bookingJson;
 import '../notifications_spanish_test.dart'

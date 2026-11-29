@@ -8,7 +8,7 @@ import '../domain/token_source.dart';
 
 /// The app's session: signs in, resumes the one that was stored and closes it.
 class Session extends ChangeNotifier implements TokenSource {
-  Session({required SessionRepository repository}) : _repository = repository;
+  Session({required this._repository});
 
   final SessionRepository _repository;
 

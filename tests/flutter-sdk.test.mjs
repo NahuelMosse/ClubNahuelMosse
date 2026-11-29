@@ -24,17 +24,17 @@ test('the app job installs a Flutter whose Dart is 3.11 or more @CI-02-S1', () =
   assert.ok(atLeast(flutterVersion, '3.41.2'), `Flutter ${flutterVersion} ships a Dart older than 3.11`);
 });
 
-test('the app job installs the latest 3.41 Flutter @CI-02-ASM-01', () => {
-  assert.equal(flutterVersion, '3.41.9');
+test('the app job installs the pinned Flutter @CI-02-ASM-01', () => {
+  assert.equal(flutterVersion, '3.50.1');
 });
 
-test('the SDK floor of the app is Dart 3.11.0 and the lock agrees @CI-02-ASM-02', () => {
-  assert.match(pubspec, /^ {2}sdk: \^3\.11\.0$/m);
-  assert.match(lock, /^ {2}dart: ">=3\.11\.0 <4\.0\.0"$/m);
+test('the SDK floor of the app is Dart 3.13.0 and the lock agrees @CI-02-ASM-02', () => {
+  assert.match(pubspec, /^ {2}sdk: \^3\.13\.0$/m);
+  assert.match(lock, /^ {2}dart: ">=3\.13\.0 <4\.0\.0"$/m);
 });
 
 test('the current docs name the Dart of the app SDK floor @CI-02-ASM-03', () => {
-  assert.match(read('apps', 'mobile', 'README.md'), /Dart `\^3\.11\.0`/);
-  assert.match(read('docs', 'technical', 'architecture.md'), /Flutter \(Dart 3\.11\)/);
-  assert.match(read('docs', 'technical', 'system-design.md'), /Flutter, Dart \^3\.11\.0, Android only/);
+  assert.match(read('apps', 'mobile', 'README.md'), /Dart `\^3\.13\.0`/);
+  assert.match(read('docs', 'technical', 'architecture.md'), /Flutter \(Dart 3\.13\)/);
+  assert.match(read('docs', 'technical', 'system-design.md'), /Flutter, Dart \^3\.13\.0, Android only/);
 });

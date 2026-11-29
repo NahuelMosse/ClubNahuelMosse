@@ -1,6 +1,6 @@
 // kit-shape: a screen or error family kept with its private parts.
 import 'dart:async';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../../common/motion.dart';
 
 /// Grows from 0.88 to 1 with a bounce each time [active] goes from false to true.

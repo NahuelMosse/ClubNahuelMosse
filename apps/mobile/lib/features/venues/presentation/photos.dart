@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The covers of the prototype. The administrator does not upload photos: each venue
 /// takes one by its number and each court the one of its sport.

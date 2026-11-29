@@ -12,9 +12,7 @@ import 'booking_json.dart';
 
 /// The bookings of the signed-in person, read and written through the API.
 class BookingsApi {
-  BookingsApi({required ApiClient api, required TokenSource session})
-    : _api = api,
-      _session = session;
+  BookingsApi({required this._api, required this._session});
 
   final ApiClient _api;
   final TokenSource _session;

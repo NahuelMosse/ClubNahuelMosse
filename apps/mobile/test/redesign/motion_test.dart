@@ -2,9 +2,9 @@ import 'dart:math' as math;
 
 import 'package:clubnahuelmosse/common/motion.dart';
 import 'package:clubnahuelmosse/theme/theme.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 Duration _ms(int n) => Duration(milliseconds: n);
 

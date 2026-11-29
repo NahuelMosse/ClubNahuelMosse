@@ -1,5 +1,5 @@
 // kit-shape: a widget with its private parts kept together.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../common/skeleton.dart';
 import '../../../l10n/app_localizations.dart';

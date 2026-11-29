@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'api/api_client.dart';
 import 'common/appearance.dart';
@@ -55,10 +55,10 @@ import 'redirect.dart';
 /// The routes of the app, with what each screen receives.
 class AppRouter {
   const AppRouter({
-    required ValueGetter<ApiClient> api,
-    required ValueGetter<Session> session,
-    required ValueGetter<Appearance> appearance,
-    required ValueGetter<NotificationCenter?> center,
+    required this._api,
+    required this._session,
+    required this._appearance,
+    required this._center,
     required this.recovery,
     required this.venues,
     required this.spaces,
@@ -67,10 +67,7 @@ class AppRouter {
     required this.adminHistory,
     required this.pending,
     required this.pendingFilters,
-  }) : _api = api,
-       _session = session,
-       _appearance = appearance,
-       _center = center;
+  });
 
   // They are read from the app on each use: if the widget is replaced with the same
   // `State`, the routes continue with what the new widget brings.

@@ -7,9 +7,9 @@ import 'package:clubnahuelmosse/features/admin/data/booking_history_json.dart';
 import 'package:clubnahuelmosse/features/admin/domain/pending_panel_filters.dart';
 import 'package:clubnahuelmosse/features/admin/presentation/booking_detail_screen.dart';
 import 'package:clubnahuelmosse/theme/theme.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
+import 'package:material_ui/material_ui.dart';
 
 import 'support/mount.dart';
 import 'package:clubnahuelmosse/features/spaces/presentation/spaces.dart';

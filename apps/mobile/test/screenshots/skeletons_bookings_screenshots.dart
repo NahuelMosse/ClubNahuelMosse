@@ -1,7 +1,7 @@
 import 'package:clubnahuelmosse/features/bookings/presentation/date_strip.dart';
 import 'package:clubnahuelmosse/features/bookings/presentation/selectable_frame.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../my_bookings_test.dart' show bookingJson;
 import '../support/admin.dart';
