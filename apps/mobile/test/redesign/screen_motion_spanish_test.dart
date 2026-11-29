@@ -26,12 +26,12 @@ import 'package:clubnahuelmosse/features/bookings/presentation/booking_confirmed
 import 'package:clubnahuelmosse/features/bookings/domain/booking.dart';
 import 'package:clubnahuelmosse/theme/theme.dart';
 import 'package:clubnahuelmosse/theme/tokens.dart';
-import 'package:flutter/material.dart';
 import 'package:clubnahuelmosse/l10n/app_localizations.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../my_bookings_test.dart' show bookingJson;
 import '../notifications_spanish_test.dart'

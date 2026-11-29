@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The photo of the club with the prototype's gradient, which ensures the text contrast.
 class LoginBackground extends StatelessWidget {

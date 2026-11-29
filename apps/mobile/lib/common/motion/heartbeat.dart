@@ -3,7 +3,7 @@
 // kit-shape: the widget and its State are a single Flutter piece
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'timings.dart';
 

@@ -6,9 +6,9 @@ import 'package:clubnahuelmosse/common/sport_tile.dart';
 import 'package:clubnahuelmosse/features/bookings/presentation/booking_confirmed_screen.dart';
 import 'package:clubnahuelmosse/features/bookings/domain/booking.dart';
 import 'package:clubnahuelmosse/theme/theme.dart';
-import 'package:flutter/material.dart';
 import 'package:clubnahuelmosse/l10n/app_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../my_bookings_test.dart' show bookingJson;
 import '../notifications_spanish_test.dart'

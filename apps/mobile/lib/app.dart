@@ -1,8 +1,8 @@
 // kit-shape: a screen or error family kept with its private parts.
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'api/api_client.dart';
 import 'common/app_language.dart';

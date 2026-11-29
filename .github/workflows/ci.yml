@@ -98,6 +98,7 @@ jobs:
           channel: stable
           cache: true
       - run: flutter pub get
+      - run: git diff pubspec.lock pubspec.yaml | head -60
       - run: flutter analyze
       # The frozen scenarios keep the format they were committed with: only lib is checked.
       - run: dart format --output=none --set-exit-if-changed lib

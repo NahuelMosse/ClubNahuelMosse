@@ -5,8 +5,8 @@ import 'package:clubnahuelmosse/app.dart';
 import 'package:clubnahuelmosse/common/appearance.dart';
 import 'package:clubnahuelmosse/features/session/presentation/access_denied_screen.dart';
 import 'package:clubnahuelmosse/features/session/presentation/login_screen.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'support/mount.dart';
 

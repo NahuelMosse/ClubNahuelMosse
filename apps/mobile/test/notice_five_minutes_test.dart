@@ -2,8 +2,8 @@ import 'package:clubnahuelmosse/features/notifications/domain/app_notification.d
 import 'package:clubnahuelmosse/features/notifications/domain/notification_kind.dart';
 import 'package:clubnahuelmosse/features/notifications/presentation/notice_card.dart';
 import 'package:clubnahuelmosse/theme/theme.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'support/mount.dart';
 

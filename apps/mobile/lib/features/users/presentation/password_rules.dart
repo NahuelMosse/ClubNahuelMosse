@@ -1,5 +1,5 @@
 // kit-shape: a screen or error family kept with its private parts.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../l10n/app_localizations.dart';
 import '../../../theme/theme.dart';

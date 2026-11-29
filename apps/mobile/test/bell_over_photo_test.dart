@@ -1,8 +1,8 @@
 import 'package:clubnahuelmosse/features/notifications/presentation/bell_button.dart';
 import 'package:clubnahuelmosse/theme/theme.dart';
 import 'package:clubnahuelmosse/theme/tokens.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'notifications_test.dart' show FakeApi, centerOf;
 import 'support/mount.dart';

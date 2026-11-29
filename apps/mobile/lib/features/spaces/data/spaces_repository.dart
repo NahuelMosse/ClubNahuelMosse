@@ -9,9 +9,7 @@ import '../domain/space_exceptions.dart';
 /// The sports spaces, read, created, edited and deactivated in the API with the open
 /// session.
 class SpacesRepository {
-  SpacesRepository({required ApiClient api, required TokenSource session})
-    : _api = api,
-      _session = session;
+  SpacesRepository({required this._api, required this._session});
 
   final ApiClient _api;
   final TokenSource _session;

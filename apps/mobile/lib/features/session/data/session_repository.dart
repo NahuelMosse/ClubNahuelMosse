@@ -9,8 +9,7 @@ import 'credentials.dart';
 /// The session's requests to the API and to Firebase. The ones that need the token
 /// receive it already resolved: whoever asks decides the order.
 class SessionRepository implements TokenSource {
-  SessionRepository({required this.credentials, required ApiClient api})
-    : _api = api;
+  SessionRepository({required this.credentials, required this._api});
 
   /// Signing in and out of the Firebase account: whoever needs it calls directly.
   final Credentials credentials;

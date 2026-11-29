@@ -1,7 +1,7 @@
 import 'package:clubnahuelmosse/features/spaces/presentation/sport_icons.dart';
 import 'package:clubnahuelmosse/features/venues/presentation/photos.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   test('the app shows «Básquet» with its icon @REV-05-S4', () {

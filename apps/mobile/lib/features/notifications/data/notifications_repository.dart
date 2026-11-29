@@ -7,11 +7,7 @@ import '../domain/center_reading.dart';
 
 /// The notifications and the devices of whoever signed in, in the API.
 class NotificationsRepository {
-  NotificationsRepository({
-    required ApiClient api,
-    required TokenSource session,
-  }) : _api = api,
-       _session = session;
+  NotificationsRepository({required this._api, required this._session});
 
   final ApiClient _api;
   final TokenSource _session;

@@ -8,8 +8,8 @@ import 'package:clubnahuelmosse/features/users/presentation/change_password_scre
 import 'package:clubnahuelmosse/features/users/presentation/my_profile_screen.dart';
 import 'package:clubnahuelmosse/features/users/presentation/registration_screen.dart';
 import 'package:clubnahuelmosse/theme/theme.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'support/mount.dart';
 

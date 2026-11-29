@@ -15,8 +15,8 @@ import 'package:clubnahuelmosse/features/bookings/presentation/slot_card.dart';
 import 'package:clubnahuelmosse/features/bookings/presentation/space_search_skeleton.dart';
 import 'package:clubnahuelmosse/features/venues/presentation/space_card.dart';
 import 'package:clubnahuelmosse/features/venues/presentation/space_card_skeleton.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'my_bookings_test.dart' show bookingJson;
 import 'support/admin.dart';

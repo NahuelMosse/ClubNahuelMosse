@@ -5,8 +5,8 @@ import 'package:clubnahuelmosse/features/notifications/domain/notification_syste
 import 'package:clubnahuelmosse/features/notifications/presentation/notification_center.dart';
 import 'package:clubnahuelmosse/features/notifications/presentation/notifications_screen.dart';
 import 'package:clubnahuelmosse/theme/theme.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'notifications_spanish_test.dart'
     show FakeApi, FakeSystem, centerOf, noticeJson, reminderNotice, noticesNow;

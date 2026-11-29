@@ -33,10 +33,14 @@ class FcmNotificationSystem implements NotificationSystem {
   Future<bool> requestPermission() async =>
       _granted((await _messaging.requestPermission()).authorizationStatus);
 
+  // register() and unregister() report the Firebase Installation ID, not the FCM token the API
+  // sends to; the token calls stay until the API takes the installation ID.
   @override
+  // ignore: deprecated_member_use
   Future<String?> token() => _messaging.getToken();
 
   @override
+  // ignore: deprecated_member_use
   Future<void> forgetToken() => _messaging.deleteToken();
 
   static NoticeTapped _notice(RemoteMessage message) =>
