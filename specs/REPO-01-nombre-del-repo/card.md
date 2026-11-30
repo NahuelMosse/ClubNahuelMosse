@@ -32,3 +32,4 @@ no-docs: el nombre del repositorio lo muestra GitHub; los enlaces viejos redirig
 
 - L1 · le podes cambiar el nombre al repo, porque no me gusta, no representa bien lo que es · Respuestas: nombre «court-booking-app»; marca «Todo» (también la app, en una card aparte); el TP «Ya está aprobado: Court Booking»
 - L2 · 2026-11-29 · replaces: apps/api/tests/scenarios/test_non_functional_requirements.py "the app is called ClubNahuelMosse on the device and the repository has the same name @RNF-01-H01-01" · pide que el repositorio de GitHub se llame ClubNahuelMosse, y el TP aprobado ya no lo exige · by: tests/repository-name.test.mjs "the app is called ClubNahuelMosse on the device and the repository is court-booking-app @RNF-01-H01-01 @REPO-01-S1 @REPO-01-ASM-01 @REPO-01-ASM-02"
+- L3 · 2026-11-29 · declared · RED · el test pasa desde su commit: el repositorio se renombró en GitHub antes de la card, a pedido de la persona; no hay código que escribir
