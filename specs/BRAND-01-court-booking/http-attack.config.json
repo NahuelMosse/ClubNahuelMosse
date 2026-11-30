@@ -1,0 +1,9 @@
+{
+  "routes": {
+    "/health": { "public": true, "reason": "the health check of Render, read without credentials by design" }
+  },
+  "ignore": [
+    { "id": "head-unsupported:head:HEAD /health", "reason": "BRAND-01-ASM-10: the card only renames texts; the answer of HEAD /health is existing behavior it does not touch" },
+    { "id": "not-run:path-params:GET {item}", "reason": "BRAND-01-ASM-10: the card adds no route and /health has no item route to probe" }
+  ]
+}

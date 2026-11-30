@@ -160,3 +160,9 @@ test('the launcher images and the README logo show the CB mark @BRAND-01-S4 @BRA
   assert.match(read('apps', 'mobile', 'pubspec.yaml'), /flutter_launcher_icons:[\s\S]*ios: false/);
   assert.ok(!existsSync(join(repo, 'apps', 'mobile', 'ios')));
 });
+
+test('the attacks configuration suppresses only the two existing findings of /health @BRAND-01-ASM-10', () => {
+  const config = JSON.parse(read('specs', 'BRAND-01-court-booking', 'http-attack.config.json'));
+  assert.deepEqual(config.ignore.map((entry) => entry.id), ['head-unsupported:head:HEAD /health', 'not-run:path-params:GET {item}']);
+  assert.ok(config.ignore.every((entry) => entry.reason.includes('BRAND-01-ASM-10')));
+});
