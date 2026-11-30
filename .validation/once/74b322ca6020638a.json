@@ -1,8 +1,0 @@
-{
- "name": "suite",
- "command": "node --test --test-force-exit tests/*.test.mjs docs-site/tests/*.test.mjs",
- "key": "c022ae5e5c79858637612174206e049a7b12cc451e59cb538aa31d99d93ce8a9",
- "exit": 1,
- "when": "2026-11-30T03:18:08.201Z",
- "minutes": 1.2
-}

@@ -1,8 +1,0 @@
-{
- "name": "lint",
- "command": "npx -y eslint@9 --no-config-lookup --rule {\"no-unused-vars\":\"error\"} tests/brand.test.mjs",
- "key": "d50d60e167e76020f32643a44cdc5bbd93d90784f428d5cbfc360d26eca74792",
- "exit": 0,
- "when": "2026-11-30T03:17:19.336Z",
- "minutes": 0.3
-}
