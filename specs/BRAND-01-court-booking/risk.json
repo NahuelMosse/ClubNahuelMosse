@@ -1,0 +1,86 @@
+{
+  "size": "large",
+  "review": "high",
+  "lenses": [
+    "contract",
+    "interpretation",
+    "security"
+  ],
+  "modules": [
+    "api"
+  ],
+  "signals": [
+    "ci",
+    "docs",
+    "i18n",
+    "screen"
+  ],
+  "words": [
+    "login",
+    "migración"
+  ],
+  "files": [
+    "apps/mobile/android/app/src/main/AndroidManifest.xml",
+    "apps/mobile/lib/l10n/app_es.arb",
+    "apps/mobile/lib/l10n/app_en.arb",
+    "apps/mobile/lib/l10n/app_localizations.dart",
+    "apps/mobile/lib/l10n/app_localizations_es.dart",
+    "apps/mobile/lib/l10n/app_localizations_en.dart",
+    "apps/mobile/lib/features/session/presentation/login_brand.dart",
+    "tests/brand.test.mjs",
+    "apps/api/app/shared/email.py",
+    "apps/api/app/shared/email_template.py",
+    "apps/api/openapi.json",
+    "README.md",
+    "apps/api/README.md",
+    "apps/mobile/README.md",
+    "design/DESIGN.md",
+    ".specify/memory/constitution.md",
+    ".github/workflows/dependabot-automerge.yml",
+    "docs-site/docusaurus.config.js",
+    "docs-site/scripts/copy-docs.mjs",
+    "docs-site/scripts/docstrings.py",
+    "docs-site/tests/home-page.test.mjs",
+    "docs/business/accessibility.md",
+    "docs/technical/app-navigation.md",
+    "docs/technical/architecture.md",
+    "docs/technical/code-map.md",
+    "docs/technical/glossary.md",
+    "docs/technical/infra-cost.md",
+    "docs/technical/integrations.md",
+    "docs/technical/runbook.md",
+    "docs/technical/system-design.md",
+    "apps/api/tests/unit/test_brand_replacements.py",
+    "apps/mobile/pubspec.yaml",
+    "apps/mobile/tool/generar_isotipo_test.dart",
+    "apps/mobile/test/**/*.dart",
+    "apps/mobile/integration_test/**/*.dart",
+    "apps/mobile/lib/common/logo_mark.dart",
+    "apps/mobile/android/app/src/main/res/drawable/isotipo.xml",
+    "apps/mobile/android/app/src/main/res/drawable/ic_notificacion.xml",
+    "apps/mobile/assets/icono/icono.png",
+    "apps/mobile/assets/icono/icono_primer_plano.png",
+    "apps/mobile/android/app/src/main/res/mipmap-mdpi/ic_launcher.png",
+    "apps/mobile/android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+    "apps/mobile/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+    "apps/mobile/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+    "apps/mobile/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "apps/mobile/android/app/src/main/res/drawable-mdpi/ic_launcher_foreground.png",
+    "apps/mobile/android/app/src/main/res/drawable-hdpi/ic_launcher_foreground.png",
+    "apps/mobile/android/app/src/main/res/drawable-xhdpi/ic_launcher_foreground.png",
+    "apps/mobile/android/app/src/main/res/drawable-xxhdpi/ic_launcher_foreground.png",
+    "apps/mobile/android/app/src/main/res/drawable-xxxhdpi/ic_launcher_foreground.png",
+    "docs/logo.png"
+  ],
+  "tasks": 4,
+  "declared": [
+    {
+      "lens": "visual",
+      "why": "the screens do not change their layout; the logo letters and the wordmark text are checked by tests/brand.test.mjs and by the app job of the CI",
+      "files": [
+        "apps/api/app/shared/email_template.py",
+        "docs-site/scripts/copy-docs.mjs"
+      ]
+    }
+  ]
+}
