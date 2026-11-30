@@ -1,7 +1,7 @@
-import 'package:clubnahuelmosse/common/app_language.dart';
-import 'package:clubnahuelmosse/common/skeleton.dart';
-import 'package:clubnahuelmosse/l10n/app_localizations.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/common/app_language.dart';
+import 'package:court_booking/common/skeleton.dart';
+import 'package:court_booking/l10n/app_localizations.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

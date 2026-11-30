@@ -1,6 +1,6 @@
-# Accessibility of ClubNahuelMosse
+# Accessibility of Court Booking
 
-ClubNahuelMosse wants everyone to be able to book a sports space from the app. This document says how much
+Court Booking wants everyone to be able to book a sports space from the app. This document says how much
 has been achieved today, without embellishment: what was not tested appears as `not verified`.
 
 ## Standard

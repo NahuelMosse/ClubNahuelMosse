@@ -1,12 +1,12 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:clubnahuelmosse/api/api_client.dart';
-import 'package:clubnahuelmosse/common/app_language.dart';
-import 'package:clubnahuelmosse/features/users/data/registration_service.dart';
-import 'package:clubnahuelmosse/features/users/presentation/registration_screen.dart';
-import 'package:clubnahuelmosse/l10n/app_localizations.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/api/api_client.dart';
+import 'package:court_booking/common/app_language.dart';
+import 'package:court_booking/features/users/data/registration_service.dart';
+import 'package:court_booking/features/users/presentation/registration_screen.dart';
+import 'package:court_booking/l10n/app_localizations.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:http/http.dart' as http;

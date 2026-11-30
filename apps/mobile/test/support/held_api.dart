@@ -1,8 +1,8 @@
 import 'dart:async';
 import 'dart:convert';
 
-import 'package:clubnahuelmosse/api/api_client.dart';
-import 'package:clubnahuelmosse/common/skeleton.dart';
+import 'package:court_booking/api/api_client.dart';
+import 'package:court_booking/common/skeleton.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;

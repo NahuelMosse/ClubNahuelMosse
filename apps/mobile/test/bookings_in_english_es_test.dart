@@ -1,8 +1,8 @@
 import 'dart:io';
 
-import 'package:clubnahuelmosse/features/bookings/domain/booking_status.dart';
-import 'package:clubnahuelmosse/features/bookings/presentation/booking_status_text.dart';
-import 'package:clubnahuelmosse/l10n/app_localizations.dart';
+import 'package:court_booking/features/bookings/domain/booking_status.dart';
+import 'package:court_booking/features/bookings/presentation/booking_status_text.dart';
+import 'package:court_booking/l10n/app_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:intl/date_symbol_data_local.dart';
 import 'package:material_ui/material_ui.dart';

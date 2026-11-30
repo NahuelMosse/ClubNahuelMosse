@@ -1,4 +1,4 @@
-import 'package:clubnahuelmosse/api/api_routes.dart';
+import 'package:court_booking/api/api_routes.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

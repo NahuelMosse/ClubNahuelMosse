@@ -1,4 +1,4 @@
-# Infrastructure cost · ClubNahuelMosse
+# Infrastructure cost · Court Booking
 
 Describes the `kit-3` branch. Cost model of the API and its database. Today everything runs on the Render `free` plans and costs USD 0 per month; the model
 says how much it would cost to sustain the app in production with the smallest paid plans and what would happen with ten times the

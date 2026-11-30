@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 const site = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const repo = resolve(site, '..');
 const destination = join(site, 'docs');
-const github = 'https://github.com/NahuelMosse/ClubNahuelMosse/blob/main/';
+const github = 'https://github.com/NahuelMosse/court-booking-app/blob/main/';
 
 // [source in the repo, destination in docs/, position in its section]
 const allPages = [
@@ -70,11 +70,11 @@ for (const [source, page, position] of pages) {
   const file = join(destination, page);
   mkdirSync(dirname(file), { recursive: true });
   const cover = page === 'intro.md' ? 'slug: /\n' : '';
-  // The side menu already names the product: the title without " · ClubNahuelMosse".
-  const title = (text.match(/^# (.+)$/m)?.[1] ?? '').replace(/ · ClubNahuelMosse$/, '');
+  // The side menu already names the product: the title without " · Court Booking".
+  const title = (text.match(/^# (.+)$/m)?.[1] ?? '').replace(/ · Court Booking$/, '');
   const label = page === 'intro.md' ? 'Home' : title;
   // The README opens with its own centered title: the page does not draw a second one.
-  const pageTitle = page === 'intro.md' ? `title: "ClubNahuelMosse"\nhide_title: true\n` : '';
+  const pageTitle = page === 'intro.md' ? `title: "Court Booking"\nhide_title: true\n` : '';
   const header =
     `---\n${cover}${pageTitle}sidebar_position: ${position}\nsidebar_label: ${JSON.stringify(label)}\n` +
     `custom_edit_url: ${github}${source}\n---\n\n`;
@@ -140,7 +140,7 @@ writeFileSync(
   join(swagger, 'index.html'),
   `<!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><title>API · ClubNahuelMosse</title>
+<head><meta charset="utf-8"><title>API · Court Booking</title>
 <link rel="stylesheet" href="/design/tokens.css">
 <link rel="stylesheet" href="/swagger-ui/swagger-ui.css">
 <style>

@@ -1,7 +1,7 @@
 import 'dart:math' as math;
 
-import 'package:clubnahuelmosse/common/motion.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/common/motion.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';

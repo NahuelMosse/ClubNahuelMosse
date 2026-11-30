@@ -1,6 +1,6 @@
-import 'package:clubnahuelmosse/common/bib.dart';
-import 'package:clubnahuelmosse/features/venues/presentation/venues_screen.dart';
-import 'package:clubnahuelmosse/theme/tokens.dart';
+import 'package:court_booking/common/bib.dart';
+import 'package:court_booking/features/venues/presentation/venues_screen.dart';
+import 'package:court_booking/theme/tokens.dart';
 import 'package:flutter_test/flutter_test.dart' hide testWidgets;
 
 import '../support/mount.dart';

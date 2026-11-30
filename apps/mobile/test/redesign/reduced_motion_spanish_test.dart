@@ -1,12 +1,12 @@
-import 'package:clubnahuelmosse/features/bookings/data/booking_json.dart';
+import 'package:court_booking/features/bookings/data/booking_json.dart';
 import 'dart:convert';
 
-import 'package:clubnahuelmosse/common/motion.dart';
-import 'package:clubnahuelmosse/common/sport_tile.dart';
-import 'package:clubnahuelmosse/features/bookings/presentation/booking_confirmed_screen.dart';
-import 'package:clubnahuelmosse/features/bookings/domain/booking.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
-import 'package:clubnahuelmosse/l10n/app_localizations.dart';
+import 'package:court_booking/common/motion.dart';
+import 'package:court_booking/common/sport_tile.dart';
+import 'package:court_booking/features/bookings/presentation/booking_confirmed_screen.dart';
+import 'package:court_booking/features/bookings/domain/booking.dart';
+import 'package:court_booking/theme/theme.dart';
+import 'package:court_booking/l10n/app_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -14,7 +14,7 @@ import '../my_bookings_test.dart' show bookingJson;
 import '../notifications_spanish_test.dart'
     show FakeApi, noticesNow, centerOf, reminderNotice;
 import '../support/mount.dart';
-import 'package:clubnahuelmosse/features/notifications/presentation/notice_panel.dart';
+import 'package:court_booking/features/notifications/presentation/notice_panel.dart';
 
 final _one = closeTo(1, 1e-6);
 

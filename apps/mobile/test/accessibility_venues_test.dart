@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
-import 'package:clubnahuelmosse/features/bookings/presentation/my_bookings_screen.dart';
+import 'package:court_booking/features/bookings/presentation/my_bookings_screen.dart';
 
 import 'my_bookings_test.dart' show bookingJson;
 import 'support/mount.dart';

@@ -1,11 +1,13 @@
 // kit-boundary: the app-wide widget kit, shared by every feature.
 // kit-shape: a widget with its private parts kept together.
+import 'dart:math' as math;
+
 import 'package:material_ui/material_ui.dart';
 
 import '../l10n/app_localizations.dart';
 import '../theme/tokens.dart';
 
-/// The club's logo mark: a court seen from above with the club's N and the ball, in the
+/// The logo mark of Court Booking: a court seen from above with the letters C and B, in the
 /// accent color.
 class LogoMark extends StatelessWidget {
   const LogoMark({
@@ -42,8 +44,8 @@ class LogoMark extends StatelessWidget {
   }
 }
 
-/// Draws the court, the N and the ball of the [LogoMark] on a 64 grid scaled to the
-/// available size, with the measures of the Figma `Marca/Isotipo` component.
+/// Draws the court and the letters C and B of the [LogoMark] on a 64 grid scaled to the
+/// available size, from the court of the Figma `Marca/Isotipo` component.
 class LogoMarkPainter extends CustomPainter {
   const LogoMarkPainter({required this.color});
 
@@ -73,16 +75,28 @@ class LogoMarkPainter extends CustomPainter {
     canvas.drawLine(Offset(3 * e, 32 * e), Offset(12 * e, 32 * e), thin);
     canvas.drawLine(Offset(52 * e, 32 * e), Offset(61 * e, 32 * e), thin);
 
-    final letterN = Path()
-      ..moveTo(18 * e, 46 * e)
-      ..lineTo(18 * e, 18 * e)
-      ..lineTo(46 * e, 46 * e)
-      ..lineTo(46 * e, 24 * e);
-    canvas.drawPath(letterN, thick..strokeJoin = StrokeJoin.round);
-
-    canvas.drawCircle(Offset(46 * e, 14 * e), 5 * e, Paint()..color = color);
+    // The C is an arc open to the right; the B is a stem with two bowls.
+    Rect disc(double x, double y, double r) =>
+        Rect.fromCircle(center: Offset(x * e, y * e), radius: r * e);
+    final letterC = Path()..addArc(disc(28.5, 32, 11.5), _rad(-55), _rad(-250));
+    final letterB = Path()
+      ..moveTo(41.5 * e, 20.5 * e)
+      ..lineTo(41.5 * e, 43.5 * e)
+      ..moveTo(41.5 * e, 20.5 * e)
+      ..lineTo(43.5 * e, 20.5 * e)
+      ..arcTo(disc(43.5, 26.25, 5.75), _rad(-90), _rad(180), false)
+      ..lineTo(41.5 * e, 32 * e)
+      ..moveTo(41.5 * e, 32 * e)
+      ..lineTo(43.5 * e, 32 * e)
+      ..arcTo(disc(43.5, 37.75, 5.75), _rad(-90), _rad(180), false)
+      ..lineTo(41.5 * e, 43.5 * e);
+    thick.strokeJoin = StrokeJoin.round;
+    canvas.drawPath(letterC, thick);
+    canvas.drawPath(letterB, thick);
   }
 
   @override
   bool shouldRepaint(LogoMarkPainter oldDelegate) => oldDelegate.color != color;
 }
+
+double _rad(double degrees) => degrees * math.pi / 180;

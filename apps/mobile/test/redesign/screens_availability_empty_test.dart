@@ -1,4 +1,4 @@
-import 'package:clubnahuelmosse/common/day_timeline.dart';
+import 'package:court_booking/common/day_timeline.dart';
 import 'package:flutter_test/flutter_test.dart' hide testWidgets;
 import 'package:material_ui/material_ui.dart';
 

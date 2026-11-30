@@ -1,5 +1,5 @@
-import 'package:clubnahuelmosse/features/notifications/domain/notification_kind.dart';
-import 'package:clubnahuelmosse/features/session/domain/role.dart';
+import 'package:court_booking/features/notifications/domain/notification_kind.dart';
+import 'package:court_booking/features/session/domain/role.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 // Replaces the Role and NotificationKind test of account_in_english_test.dart (card

@@ -1,9 +1,9 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:clubnahuelmosse/common/config.dart';
-import 'package:clubnahuelmosse/features/session/data/firebase.dart';
-import 'package:clubnahuelmosse/main.dart' as app;
+import 'package:court_booking/common/config.dart';
+import 'package:court_booking/features/session/data/firebase.dart';
+import 'package:court_booking/main.dart' as app;
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;

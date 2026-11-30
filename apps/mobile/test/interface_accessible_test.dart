@@ -1,16 +1,16 @@
-import 'package:clubnahuelmosse/features/users/data/registration_service.dart';
+import 'package:court_booking/features/users/data/registration_service.dart';
 import 'dart:convert';
 
 import 'package:clock/clock.dart';
-import 'package:clubnahuelmosse/api/api_client.dart';
-import 'package:clubnahuelmosse/common/bottom_bar.dart';
-import 'package:clubnahuelmosse/common/button.dart';
-import 'package:clubnahuelmosse/common/calendar.dart';
-import 'package:clubnahuelmosse/common/text_field.dart';
-import 'package:clubnahuelmosse/features/admin/presentation/deactivation_dialogs.dart';
-import 'package:clubnahuelmosse/common/selector.dart';
-import 'package:clubnahuelmosse/common/clock.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/api/api_client.dart';
+import 'package:court_booking/common/bottom_bar.dart';
+import 'package:court_booking/common/button.dart';
+import 'package:court_booking/common/calendar.dart';
+import 'package:court_booking/common/text_field.dart';
+import 'package:court_booking/features/admin/presentation/deactivation_dialogs.dart';
+import 'package:court_booking/common/selector.dart';
+import 'package:court_booking/common/clock.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
@@ -21,7 +21,7 @@ import 'my_bookings_test.dart' show bookingJson;
 import 'support/admin.dart';
 import 'support/mount.dart';
 import 'support/user.dart';
-import 'package:clubnahuelmosse/features/users/presentation/registration_screen.dart';
+import 'package:court_booking/features/users/presentation/registration_screen.dart';
 
 /// The WCAG contrast between two opaque colors.
 double contrast(Color a, Color b) {

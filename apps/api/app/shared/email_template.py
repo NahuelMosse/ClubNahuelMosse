@@ -11,7 +11,7 @@ TEXT = "#FFFFFF"
 TEXT_MUTED = "#A1A1AA"
 BORDER = "#27272A"
 TYPEFACE = "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
-BRAND = "CLUB NAHUEL MOSSE"
+BRAND = "COURT BOOKING"
 CARD_WIDTH = 560
 
 

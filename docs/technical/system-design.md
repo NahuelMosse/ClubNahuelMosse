@@ -1,4 +1,4 @@
-# System design · ClubNahuelMosse
+# System design · Court Booking
 
 Describes the system as it is on `main`: data model, infrastructure, observability, errors, external dependencies,
 threats, secrets, personal data and the performance budget. Every claim cites its file, a test or a command;
@@ -14,7 +14,7 @@ architecture and the flows are in [`architecture.md`](architecture.md), where ea
 C4Context
   Person(socio, "Club member", "Books sports spaces from the phone")
   Person(admin, "Administrator", "Manages venues, spaces and bookings")
-  System(app, "ClubNahuelMosse", "Sports space bookings: mobile app and API")
+  System(app, "Court Booking", "Sports space bookings: mobile app and API")
   System_Ext(auth, "Firebase Authentication", "Accounts, passwords and session tokens")
   System_Ext(fcm, "Firebase Cloud Messaging", "Push notices to the phones")
   System_Ext(correo, "Outgoing mail server", "Password recovery links")

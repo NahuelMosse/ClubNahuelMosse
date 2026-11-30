@@ -1,4 +1,4 @@
-import 'package:clubnahuelmosse/common/selectable_chip.dart';
+import 'package:court_booking/common/selectable_chip.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

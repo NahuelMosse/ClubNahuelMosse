@@ -1,7 +1,7 @@
-import 'package:clubnahuelmosse/features/notifications/domain/app_notification.dart';
-import 'package:clubnahuelmosse/features/notifications/domain/notification_kind.dart';
-import 'package:clubnahuelmosse/features/notifications/presentation/notice_card.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/features/notifications/domain/app_notification.dart';
+import 'package:court_booking/features/notifications/domain/notification_kind.dart';
+import 'package:court_booking/features/notifications/presentation/notice_card.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

@@ -31,8 +31,8 @@ Map<String, Set<String>> _files() {
     final targets = <String>{};
     for (final m in _import.allMatches(f.readAsStringSync())) {
       final usage = m.group(1)!;
-      if (usage.startsWith('package:clubnahuelmosse/')) {
-        targets.add(usage.substring('package:clubnahuelmosse/'.length));
+      if (usage.startsWith('package:court_booking/')) {
+        targets.add(usage.substring('package:court_booking/'.length));
       } else if (!usage.contains(':')) {
         targets.add(Uri.parse(path).resolve(usage).path);
       }

@@ -1,6 +1,6 @@
-import 'package:clubnahuelmosse/api/api_client.dart';
-import 'package:clubnahuelmosse/common/error_dialog.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/api/api_client.dart';
+import 'package:court_booking/common/error_dialog.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';

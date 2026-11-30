@@ -1,18 +1,18 @@
-import 'package:clubnahuelmosse/features/session/data/session_repository.dart';
-import 'package:clubnahuelmosse/common/text_field.dart';
-import 'package:clubnahuelmosse/common/logo_mark.dart';
-import 'package:clubnahuelmosse/common/motion.dart';
-import 'package:clubnahuelmosse/common/pending_booking.dart';
-import 'package:clubnahuelmosse/common/snackbar.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/features/session/data/session_repository.dart';
+import 'package:court_booking/common/text_field.dart';
+import 'package:court_booking/common/logo_mark.dart';
+import 'package:court_booking/common/motion.dart';
+import 'package:court_booking/common/pending_booking.dart';
+import 'package:court_booking/common/snackbar.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import '../support/mount.dart';
-import 'package:clubnahuelmosse/features/session/domain/session_exceptions.dart';
-import 'package:clubnahuelmosse/features/session/presentation/login_screen.dart';
-import 'package:clubnahuelmosse/features/session/presentation/session.dart';
-import 'package:clubnahuelmosse/common/app_language.dart';
-import 'package:clubnahuelmosse/l10n/app_localizations.dart';
+import 'package:court_booking/features/session/domain/session_exceptions.dart';
+import 'package:court_booking/features/session/presentation/login_screen.dart';
+import 'package:court_booking/features/session/presentation/session.dart';
+import 'package:court_booking/common/app_language.dart';
+import 'package:court_booking/l10n/app_localizations.dart';
 
 void main() {
   testWidgets(

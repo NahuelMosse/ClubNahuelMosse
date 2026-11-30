@@ -1,4 +1,4 @@
-import 'package:clubnahuelmosse/features/venues/domain/weekdays_label.dart';
+import 'package:court_booking/features/venues/domain/weekdays_label.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

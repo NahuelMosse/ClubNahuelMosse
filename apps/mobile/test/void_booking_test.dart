@@ -1,23 +1,23 @@
-import 'package:clubnahuelmosse/features/spaces/data/spaces_repository.dart';
-import 'package:clubnahuelmosse/features/venues/data/venues_repository.dart';
+import 'package:court_booking/features/spaces/data/spaces_repository.dart';
+import 'package:court_booking/features/venues/data/venues_repository.dart';
 import 'dart:convert';
 
-import 'package:clubnahuelmosse/features/admin/data/booking_history_api.dart';
-import 'package:clubnahuelmosse/features/admin/domain/history_filters.dart';
-import 'package:clubnahuelmosse/features/admin/data/booking_history_json.dart';
-import 'package:clubnahuelmosse/features/admin/domain/pending_panel_filters.dart';
-import 'package:clubnahuelmosse/features/admin/presentation/booking_detail_screen.dart';
-import 'package:clubnahuelmosse/features/admin/presentation/admin_panel_screen.dart';
-import 'package:clubnahuelmosse/common/price_format.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/features/admin/data/booking_history_api.dart';
+import 'package:court_booking/features/admin/domain/history_filters.dart';
+import 'package:court_booking/features/admin/data/booking_history_json.dart';
+import 'package:court_booking/features/admin/domain/pending_panel_filters.dart';
+import 'package:court_booking/features/admin/presentation/booking_detail_screen.dart';
+import 'package:court_booking/features/admin/presentation/admin_panel_screen.dart';
+import 'package:court_booking/common/price_format.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:material_ui/material_ui.dart';
 
 import 'support/admin.dart';
 import 'support/mount.dart';
-import 'package:clubnahuelmosse/features/spaces/presentation/spaces.dart';
-import 'package:clubnahuelmosse/features/venues/presentation/venues.dart';
+import 'package:court_booking/features/spaces/presentation/spaces.dart';
+import 'package:court_booking/features/venues/presentation/venues.dart';
 
 String bookingJson({bool voidable = true, String status = 'active'}) =>
     '{"id": "00000000-0000-7000-8000-000000000001", "space_id": "00000000-0000-7000-8000-000000000009", "venue_id": "00000000-0000-7000-8000-000000000001", "space":'

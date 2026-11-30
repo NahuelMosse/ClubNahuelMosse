@@ -1,5 +1,5 @@
-import 'package:clubnahuelmosse/features/session/presentation/access_denied_screen.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/features/session/presentation/access_denied_screen.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart' hide testWidgets;
 import 'package:material_ui/material_ui.dart';
 

@@ -1,10 +1,10 @@
-import 'package:clubnahuelmosse/features/admin/domain/outside_hours.dart';
-import 'package:clubnahuelmosse/features/admin/domain/space_price.dart';
-import 'package:clubnahuelmosse/features/admin/domain/venue_problem.dart';
-import 'package:clubnahuelmosse/features/admin/domain/venue_rules.dart';
-import 'package:clubnahuelmosse/features/spaces/domain/space.dart';
-import 'package:clubnahuelmosse/features/venues/domain/venue.dart';
-import 'package:clubnahuelmosse/features/venues/domain/venue_summary.dart';
+import 'package:court_booking/features/admin/domain/outside_hours.dart';
+import 'package:court_booking/features/admin/domain/space_price.dart';
+import 'package:court_booking/features/admin/domain/venue_problem.dart';
+import 'package:court_booking/features/admin/domain/venue_rules.dart';
+import 'package:court_booking/features/spaces/domain/space.dart';
+import 'package:court_booking/features/venues/domain/venue.dart';
+import 'package:court_booking/features/venues/domain/venue_summary.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 Venue _venue({

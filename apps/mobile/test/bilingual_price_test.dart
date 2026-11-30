@@ -1,7 +1,7 @@
 import 'dart:ui';
 
-import 'package:clubnahuelmosse/common/app_language.dart';
-import 'package:clubnahuelmosse/common/price_format.dart';
+import 'package:court_booking/common/app_language.dart';
+import 'package:court_booking/common/price_format.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

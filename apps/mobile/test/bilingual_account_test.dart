@@ -1,13 +1,13 @@
-import 'package:clubnahuelmosse/common/appearance.dart';
-import 'package:clubnahuelmosse/features/session/data/password_recovery.dart';
-import 'package:clubnahuelmosse/features/session/presentation/forgot_password_screen.dart';
-import 'package:clubnahuelmosse/features/session/presentation/new_password_screen.dart';
-import 'package:clubnahuelmosse/features/users/data/registration_service.dart';
-import 'package:clubnahuelmosse/features/users/domain/registration_rules.dart';
-import 'package:clubnahuelmosse/features/users/presentation/change_password_screen.dart';
-import 'package:clubnahuelmosse/features/users/presentation/my_profile_screen.dart';
-import 'package:clubnahuelmosse/features/users/presentation/registration_screen.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/common/appearance.dart';
+import 'package:court_booking/features/session/data/password_recovery.dart';
+import 'package:court_booking/features/session/presentation/forgot_password_screen.dart';
+import 'package:court_booking/features/session/presentation/new_password_screen.dart';
+import 'package:court_booking/features/users/data/registration_service.dart';
+import 'package:court_booking/features/users/domain/registration_rules.dart';
+import 'package:court_booking/features/users/presentation/change_password_screen.dart';
+import 'package:court_booking/features/users/presentation/my_profile_screen.dart';
+import 'package:court_booking/features/users/presentation/registration_screen.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

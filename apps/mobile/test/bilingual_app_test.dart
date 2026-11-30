@@ -2,16 +2,16 @@ import 'dart:convert';
 import 'dart:io';
 import 'dart:ui';
 
-import 'package:clubnahuelmosse/api/api_client.dart';
-import 'package:clubnahuelmosse/common/app_language.dart';
-import 'package:clubnahuelmosse/common/dates.dart';
-import 'package:clubnahuelmosse/common/pending_booking.dart';
-import 'package:clubnahuelmosse/common/price_format.dart';
-import 'package:clubnahuelmosse/features/session/data/session_repository.dart';
-import 'package:clubnahuelmosse/features/session/domain/session_exceptions.dart';
-import 'package:clubnahuelmosse/features/session/presentation/login_screen.dart';
-import 'package:clubnahuelmosse/features/session/presentation/session.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/api/api_client.dart';
+import 'package:court_booking/common/app_language.dart';
+import 'package:court_booking/common/dates.dart';
+import 'package:court_booking/common/pending_booking.dart';
+import 'package:court_booking/common/price_format.dart';
+import 'package:court_booking/features/session/data/session_repository.dart';
+import 'package:court_booking/features/session/domain/session_exceptions.dart';
+import 'package:court_booking/features/session/presentation/login_screen.dart';
+import 'package:court_booking/features/session/presentation/session.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

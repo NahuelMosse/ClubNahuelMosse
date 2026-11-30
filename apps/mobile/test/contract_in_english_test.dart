@@ -1,12 +1,12 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:clubnahuelmosse/api/api_routes.dart';
-import 'package:clubnahuelmosse/features/bookings/data/booking_json.dart';
-import 'package:clubnahuelmosse/features/bookings/domain/booking_status.dart';
-import 'package:clubnahuelmosse/features/notifications/domain/notification_kind.dart';
-import 'package:clubnahuelmosse/features/notifications/domain/notification_system.dart';
-import 'package:clubnahuelmosse/features/venues/domain/venue.dart';
+import 'package:court_booking/api/api_routes.dart';
+import 'package:court_booking/features/bookings/data/booking_json.dart';
+import 'package:court_booking/features/bookings/domain/booking_status.dart';
+import 'package:court_booking/features/notifications/domain/notification_kind.dart';
+import 'package:court_booking/features/notifications/domain/notification_system.dart';
+import 'package:court_booking/features/venues/domain/venue.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 const _bookingId = '00000000-0000-7000-8000-0000000000b1';

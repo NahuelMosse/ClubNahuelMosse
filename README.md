@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/logo.png" width="96" alt="ClubNahuelMosse logo"></p>
+<p align="center"><img src="docs/logo.png" width="96" alt="Court Booking logo"></p>
 
-<h1 align="center">ClubNahuelMosse</h1>
+<h1 align="center">Court Booking</h1>
 
 <p align="center"><strong>Book a court in three steps, without calling or writing to the club.</strong><br>
 Mobile app to book sports spaces, see their availability and get notifications. Electiva General, Universidad de Morón.</p>

@@ -1,17 +1,17 @@
-import 'package:clubnahuelmosse/features/bookings/data/booking_json.dart';
+import 'package:court_booking/features/bookings/data/booking_json.dart';
 import 'dart:convert';
 
-import 'package:clubnahuelmosse/features/admin/data/booking_history_json.dart';
+import 'package:court_booking/features/admin/data/booking_history_json.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 
 import 'support/admin.dart';
 import 'support/mount.dart';
 import 'support/user.dart';
-import 'package:clubnahuelmosse/features/notifications/domain/app_notification.dart';
-import 'package:clubnahuelmosse/features/notifications/domain/notification_system.dart';
-import 'package:clubnahuelmosse/features/spaces/domain/space.dart';
-import 'package:clubnahuelmosse/features/venues/domain/venue.dart';
+import 'package:court_booking/features/notifications/domain/app_notification.dart';
+import 'package:court_booking/features/notifications/domain/notification_system.dart';
+import 'package:court_booking/features/spaces/domain/space.dart';
+import 'package:court_booking/features/venues/domain/venue.dart';
 
 const _venue = '0192f3c4-7a10-7b2e-9c11-5d8e2a6f0001';
 const _space = '0192f3c4-7a10-7b2e-9c11-5d8e2a6f0002';

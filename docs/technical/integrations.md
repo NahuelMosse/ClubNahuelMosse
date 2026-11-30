@@ -1,4 +1,4 @@
-# Integrations · ClubNahuelMosse
+# Integrations · Court Booking
 
 The external services the system uses, what each one is used for and in which repo files the integration is made.
 Only variables are named, never their values. To operate them, the [runbook](runbook.md); for context, the

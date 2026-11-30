@@ -41,11 +41,11 @@ class LoginBrand extends StatelessWidget {
                 TextSpan(
                   children: [
                     TextSpan(
-                      text: 'CLUB ',
+                      text: 'COURT ',
                       style: TextStyle(color: p.textOnMedia),
                     ),
                     TextSpan(
-                      text: 'NAHUELMOSSE',
+                      text: 'BOOKING',
                       style: TextStyle(color: p.accentOnMedia),
                     ),
                   ],

@@ -1,5 +1,5 @@
-import 'package:clubnahuelmosse/features/spaces/presentation/sport_icons.dart';
-import 'package:clubnahuelmosse/features/venues/presentation/photos.dart';
+import 'package:court_booking/features/spaces/presentation/sport_icons.dart';
+import 'package:court_booking/features/venues/presentation/photos.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

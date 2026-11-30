@@ -1,5 +1,5 @@
 ---
-name: ClubNahuelMosse
+name: Court Booking
 colors:
   primary: "#D4FF3D"
   accent: "#4D6600"
@@ -19,6 +19,6 @@ typography:
     fontFamily: JetBrains Mono
 ---
 
-# ClubNahuelMosse brand sheet
+# Court Booking brand sheet
 
 The values of `design/tokens.css` and `design/line.md`: lime on neutral black in dark mode, olive ink on white in light mode. Inter for text, JetBrains Mono for code.

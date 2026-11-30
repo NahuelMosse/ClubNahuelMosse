@@ -1,9 +1,9 @@
-import 'package:clubnahuelmosse/app.dart';
-import 'package:clubnahuelmosse/common/appearance.dart';
-import 'package:clubnahuelmosse/features/session/data/password_recovery.dart';
-import 'package:clubnahuelmosse/features/session/presentation/forgot_password_screen.dart';
-import 'package:clubnahuelmosse/features/session/presentation/new_password_screen.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/app.dart';
+import 'package:court_booking/common/appearance.dart';
+import 'package:court_booking/features/session/data/password_recovery.dart';
+import 'package:court_booking/features/session/presentation/forgot_password_screen.dart';
+import 'package:court_booking/features/session/presentation/new_password_screen.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:http/http.dart' as http;

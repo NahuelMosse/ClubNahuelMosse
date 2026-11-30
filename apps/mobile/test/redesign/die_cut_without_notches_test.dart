@@ -1,8 +1,8 @@
-import 'package:clubnahuelmosse/common/die_cut.dart';
-import 'package:clubnahuelmosse/common/empty_state.dart';
-import 'package:clubnahuelmosse/common/motion/celebration.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
-import 'package:clubnahuelmosse/theme/tokens.dart';
+import 'package:court_booking/common/die_cut.dart';
+import 'package:court_booking/common/empty_state.dart';
+import 'package:court_booking/common/motion/celebration.dart';
+import 'package:court_booking/theme/theme.dart';
+import 'package:court_booking/theme/tokens.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'dart:ui' show Tristate;
 
-import 'package:clubnahuelmosse/api/api_client.dart';
+import 'package:court_booking/api/api_client.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';

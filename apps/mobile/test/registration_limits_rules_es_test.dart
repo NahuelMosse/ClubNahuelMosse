@@ -1,4 +1,4 @@
-import 'package:clubnahuelmosse/features/users/domain/registration_rules.dart';
+import 'package:court_booking/features/users/domain/registration_rules.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

@@ -1,8 +1,8 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:clubnahuelmosse/features/users/data/registration_service.dart';
-import 'package:clubnahuelmosse/features/users/domain/registration_data.dart';
+import 'package:court_booking/features/users/data/registration_service.dart';
+import 'package:court_booking/features/users/domain/registration_data.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 

@@ -104,7 +104,7 @@ abstract class AppLocalizations {
   /// No description provided for @appName.
   ///
   /// In en, this message translates to:
-  /// **'Club Nahuel Mosse'**
+  /// **'Court Booking'**
   String get appName;
 
   /// No description provided for @accountTitle.
@@ -3128,7 +3128,7 @@ abstract class AppLocalizations {
   /// No description provided for @notificationFrom.
   ///
   /// In en, this message translates to:
-  /// **'CLUBNAHUELMOSSE · {when}'**
+  /// **'COURT BOOKING · {when}'**
   String notificationFrom(Object when);
 
   /// No description provided for @notificationsCloseLabel.

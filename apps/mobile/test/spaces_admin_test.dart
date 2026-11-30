@@ -1,15 +1,15 @@
-import 'package:clubnahuelmosse/features/spaces/data/spaces_repository.dart';
-import 'package:clubnahuelmosse/features/spaces/domain/space_exceptions.dart';
+import 'package:court_booking/features/spaces/data/spaces_repository.dart';
+import 'package:court_booking/features/spaces/domain/space_exceptions.dart';
 import 'dart:convert';
 
-import 'package:clubnahuelmosse/api/api_client.dart';
-import 'package:clubnahuelmosse/app.dart';
-import 'package:clubnahuelmosse/common/appearance.dart';
-import 'package:clubnahuelmosse/common/price_format.dart';
-import 'package:clubnahuelmosse/features/spaces/domain/space.dart';
-import 'package:clubnahuelmosse/features/spaces/presentation/space_texts.dart';
-import 'package:clubnahuelmosse/features/spaces/presentation/spaces.dart';
-import 'package:clubnahuelmosse/l10n/app_localizations.dart';
+import 'package:court_booking/api/api_client.dart';
+import 'package:court_booking/app.dart';
+import 'package:court_booking/common/appearance.dart';
+import 'package:court_booking/common/price_format.dart';
+import 'package:court_booking/features/spaces/domain/space.dart';
+import 'package:court_booking/features/spaces/presentation/space_texts.dart';
+import 'package:court_booking/features/spaces/presentation/spaces.dart';
+import 'package:court_booking/l10n/app_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:material_ui/material_ui.dart';

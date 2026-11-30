@@ -1,4 +1,4 @@
-# ClubNahuelMosse — API
+# Court Booking — API
 
 REST API for sports space bookings, in FastAPI with PostgreSQL. Firebase Authentication identifies
 people and Firebase Cloud Messaging sends the notifications. The OpenAPI documentation is published

@@ -1,4 +1,4 @@
-# Code map · ClubNahuelMosse
+# Code map · Court Booking
 
 Where everything is in the repo. The architecture (the pieces, how they talk and why) is in
 [`architecture.md`](architecture.md); here go the folders, the files and what each one holds. Symbols are cited by

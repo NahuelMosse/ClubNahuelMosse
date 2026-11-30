@@ -1,15 +1,15 @@
 import 'dart:io';
 import 'dart:typed_data';
 
-import 'package:clubnahuelmosse/common/bib.dart';
-import 'package:clubnahuelmosse/common/day_timeline.dart';
-import 'package:clubnahuelmosse/common/die_cut.dart';
-import 'package:clubnahuelmosse/common/logo_mark.dart';
-import 'package:clubnahuelmosse/common/marker.dart';
-import 'package:clubnahuelmosse/common/member_profile.dart';
-import 'package:clubnahuelmosse/common/sport_tile.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
-import 'package:clubnahuelmosse/theme/tokens.dart';
+import 'package:court_booking/common/bib.dart';
+import 'package:court_booking/common/day_timeline.dart';
+import 'package:court_booking/common/die_cut.dart';
+import 'package:court_booking/common/logo_mark.dart';
+import 'package:court_booking/common/marker.dart';
+import 'package:court_booking/common/member_profile.dart';
+import 'package:court_booking/common/sport_tile.dart';
+import 'package:court_booking/theme/theme.dart';
+import 'package:court_booking/theme/tokens.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

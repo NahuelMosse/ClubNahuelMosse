@@ -12,7 +12,7 @@ class AppLocalizationsEs extends AppLocalizations {
   AppLocalizationsEs([String locale = 'es']) : super(locale);
 
   @override
-  String get appName => 'Club Nahuel Mosse';
+  String get appName => 'Court Booking';
 
   @override
   String get accountTitle => 'Tu cuenta';
@@ -1829,7 +1829,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String notificationFrom(Object when) {
-    return 'CLUBNAHUELMOSSE · $when';
+    return 'COURT BOOKING · $when';
   }
 
   @override

@@ -11,7 +11,7 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parent.parent
 APP = SITE.parent / "apps" / "api" / "app"
 DESTINATION = SITE / "docs" / "code"
-GITHUB = "https://github.com/NahuelMosse/ClubNahuelMosse/blob/main/apps/api/app/"
+GITHUB = "https://github.com/NahuelMosse/court-booking-app/blob/main/apps/api/app/"
 
 LAYERS = [
     ("interfaz", "Interface", "The HTTP routes, the middleware and the console commands."),

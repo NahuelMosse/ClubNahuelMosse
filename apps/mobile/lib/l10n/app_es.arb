@@ -1,6 +1,6 @@
 {
   "@@locale": "es",
-  "appName": "Club Nahuel Mosse",
+  "appName": "Court Booking",
   "accountTitle": "Tu cuenta",
   "accountCloseCard": "Cerrar la tarjeta de tu cuenta",
   "accountActiveMember": "MIEMBRO ACTIVO",
@@ -499,7 +499,7 @@
   "notificationsTitle": "Notificaciones",
   "notificationsBellUnread": "Notificaciones, {unread} sin leer",
   "notificationUnread": "sin leer",
-  "notificationFrom": "CLUBNAHUELMOSSE · {when}",
+  "notificationFrom": "COURT BOOKING · {when}",
   "notificationsCloseLabel": "Cerrar las notificaciones",
   "notificationsPanelTitle": "NOTIFICACIONES",
   "notificationsMarkAll": "MARCAR TODAS",

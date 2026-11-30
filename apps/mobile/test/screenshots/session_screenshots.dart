@@ -1,21 +1,21 @@
-import 'package:clubnahuelmosse/features/spaces/data/spaces_repository.dart';
-import 'package:clubnahuelmosse/features/venues/data/venues_repository.dart';
-import 'package:clubnahuelmosse/common/appearance.dart';
-import 'package:clubnahuelmosse/features/admin/data/booking_history_api.dart';
-import 'package:clubnahuelmosse/features/admin/domain/pending_panel_filters.dart';
-import 'package:clubnahuelmosse/features/admin/presentation/admin_panel_screen.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/features/spaces/data/spaces_repository.dart';
+import 'package:court_booking/features/venues/data/venues_repository.dart';
+import 'package:court_booking/common/appearance.dart';
+import 'package:court_booking/features/admin/data/booking_history_api.dart';
+import 'package:court_booking/features/admin/domain/pending_panel_filters.dart';
+import 'package:court_booking/features/admin/presentation/admin_panel_screen.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart' hide testWidgets;
 import 'package:material_ui/material_ui.dart';
 
 import '../support/mount.dart';
 import '../support/fixed_clock.dart';
-import 'package:clubnahuelmosse/features/session/data/password_recovery.dart';
-import 'package:clubnahuelmosse/features/session/presentation/forgot_password_screen.dart';
-import 'package:clubnahuelmosse/features/session/presentation/new_password_screen.dart';
-import 'package:clubnahuelmosse/features/spaces/presentation/spaces.dart';
-import 'package:clubnahuelmosse/features/users/presentation/my_profile_screen.dart';
-import 'package:clubnahuelmosse/features/venues/presentation/venues.dart';
+import 'package:court_booking/features/session/data/password_recovery.dart';
+import 'package:court_booking/features/session/presentation/forgot_password_screen.dart';
+import 'package:court_booking/features/session/presentation/new_password_screen.dart';
+import 'package:court_booking/features/spaces/presentation/spaces.dart';
+import 'package:court_booking/features/users/presentation/my_profile_screen.dart';
+import 'package:court_booking/features/venues/presentation/venues.dart';
 
 /// Asserts nothing: produces the step-9 strip to compare against the prototype.
 void main() {

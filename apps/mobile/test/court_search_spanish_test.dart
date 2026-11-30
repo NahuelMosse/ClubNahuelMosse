@@ -1,10 +1,10 @@
 import 'dart:ui' show Tristate;
 
-import 'package:clubnahuelmosse/common/clock.dart';
-import 'package:clubnahuelmosse/features/bookings/domain/search_rules.dart';
-import 'package:clubnahuelmosse/features/bookings/presentation/search_problem_texts.dart';
-import 'package:clubnahuelmosse/features/venues/domain/venue.dart';
-import 'package:clubnahuelmosse/l10n/app_localizations.dart';
+import 'package:court_booking/common/clock.dart';
+import 'package:court_booking/features/bookings/domain/search_rules.dart';
+import 'package:court_booking/features/bookings/presentation/search_problem_texts.dart';
+import 'package:court_booking/features/venues/domain/venue.dart';
+import 'package:court_booking/l10n/app_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:intl/date_symbol_data_local.dart';

@@ -1,5 +1,5 @@
-import 'package:clubnahuelmosse/common/club_timezone.dart';
-import 'package:clubnahuelmosse/features/home/presentation/home_greeting.dart';
+import 'package:court_booking/common/club_timezone.dart';
+import 'package:court_booking/features/home/presentation/home_greeting.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
 

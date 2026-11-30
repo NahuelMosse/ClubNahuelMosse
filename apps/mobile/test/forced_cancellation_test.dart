@@ -1,17 +1,17 @@
-import 'package:clubnahuelmosse/features/spaces/data/spaces_repository.dart';
+import 'package:court_booking/features/spaces/data/spaces_repository.dart';
 import 'dart:convert';
 
-import 'package:clubnahuelmosse/features/admin/data/booking_history_api.dart';
-import 'package:clubnahuelmosse/features/admin/domain/history_filters.dart';
-import 'package:clubnahuelmosse/features/admin/data/booking_history_json.dart';
-import 'package:clubnahuelmosse/features/admin/domain/pending_panel_filters.dart';
-import 'package:clubnahuelmosse/features/admin/presentation/booking_detail_screen.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/features/admin/data/booking_history_api.dart';
+import 'package:court_booking/features/admin/domain/history_filters.dart';
+import 'package:court_booking/features/admin/data/booking_history_json.dart';
+import 'package:court_booking/features/admin/domain/pending_panel_filters.dart';
+import 'package:court_booking/features/admin/presentation/booking_detail_screen.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'support/mount.dart';
-import 'package:clubnahuelmosse/features/spaces/presentation/spaces.dart';
+import 'package:court_booking/features/spaces/presentation/spaces.dart';
 
 String bookingJson({
   String status = 'voided',

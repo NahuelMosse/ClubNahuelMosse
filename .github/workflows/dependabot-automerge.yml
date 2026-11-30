@@ -7,7 +7,7 @@ permissions:
   pull-requests: write
 jobs:
   automerge:
-    if: github.event.pull_request.user.login == 'dependabot[bot]' && github.repository == 'NahuelMosse/ClubNahuelMosse'
+    if: github.event.pull_request.user.login == 'dependabot[bot]' && github.repository == 'NahuelMosse/court-booking-app'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
