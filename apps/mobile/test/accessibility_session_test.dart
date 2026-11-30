@@ -171,7 +171,7 @@ void main() {
     await mountScreen(tester, login(), theme: darkTheme);
     expect(find.bySemanticsLabel('Correo'), findsOneWidget);
     expect(find.bySemanticsLabel('Contraseña'), findsOneWidget);
-    expect(find.bySemanticsLabel('Club Nahuel Mosse'), findsOneWidget);
+    expect(find.bySemanticsLabel('Court Booking'), findsOneWidget);
     semantics.dispose();
   });
 

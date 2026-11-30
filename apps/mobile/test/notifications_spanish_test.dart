@@ -326,9 +326,9 @@ void main() {
 
       expect(find.text('HOY'), findsOneWidget);
       expect(find.text('AYER'), findsOneWidget);
-      expect(find.text('CLUBNAHUELMOSSE · HACE 2 MIN'), findsOneWidget);
-      expect(find.text('CLUBNAHUELMOSSE · HACE 3 H'), findsOneWidget);
-      expect(find.text('CLUBNAHUELMOSSE · AYER'), findsOneWidget);
+      expect(find.text('COURT BOOKING · HACE 2 MIN'), findsOneWidget);
+      expect(find.text('COURT BOOKING · HACE 3 H'), findsOneWidget);
+      expect(find.text('COURT BOOKING · AYER'), findsOneWidget);
       expect(
         find.bySemanticsLabel(
           'Tu reserva es en 1 hora. Fútbol 5 · Sede Morón · 21:00 – 22:00. '
