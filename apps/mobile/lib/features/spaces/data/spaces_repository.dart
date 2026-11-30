@@ -9,9 +9,7 @@ import '../domain/space_exceptions.dart';
 /// The sports spaces, read, created, edited and deactivated in the API with the open
 /// session.
 class SpacesRepository {
-  SpacesRepository({required ApiClient api, required TokenSource session})
-    : _api = api,
-      _session = session;
+  SpacesRepository({required this._api, required this._session});
 
   final ApiClient _api;
   final TokenSource _session;
@@ -69,10 +67,8 @@ class SpacesRepository {
     );
     final r = await _get(query.toString());
     if (r.code == 422) throw SpaceRejected(fieldErrors(r.body));
-    if (r.body case {
-      'name': final String n,
-      'number': final int number,
-    } when r.code == 200) {
+    if (r.body case {'name': final String n, 'number': final int number}
+        when r.code == 200) {
       return (n, number);
     }
     throw ServerError(r.code);

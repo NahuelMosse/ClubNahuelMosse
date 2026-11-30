@@ -11,9 +11,7 @@ import 'availability_json.dart';
 
 /// The availability of the spaces, read from the API with the session open.
 class AvailabilityApi {
-  AvailabilityApi({required ApiClient api, required TokenSource session})
-    : _api = api,
-      _session = session;
+  AvailabilityApi({required this._api, required this._session});
 
   final ApiClient _api;
   final TokenSource _session;

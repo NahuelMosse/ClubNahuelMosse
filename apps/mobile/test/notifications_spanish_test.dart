@@ -15,10 +15,10 @@ import 'package:clubnahuelmosse/features/session/data/session_repository.dart';
 import 'package:clubnahuelmosse/features/session/presentation/session.dart';
 import 'package:clubnahuelmosse/l10n/app_localizations.dart';
 import 'package:clubnahuelmosse/theme/theme.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
+import 'package:material_ui/material_ui.dart';
 
 // Replaces notifications_test.dart (card ENG-19): dayLabel, arrivedLabel and DayGroup.label
 // became values that the screen writes with the app's texts; here they are read in Spanish.

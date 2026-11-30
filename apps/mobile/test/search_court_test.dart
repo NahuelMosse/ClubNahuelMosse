@@ -2,9 +2,9 @@ import 'dart:ui' show Tristate;
 
 import 'package:clubnahuelmosse/common/clock.dart';
 import 'package:clubnahuelmosse/features/bookings/domain/search_rules.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
+import 'package:material_ui/material_ui.dart';
 
 import 'support/admin.dart';
 import 'support/mount.dart';

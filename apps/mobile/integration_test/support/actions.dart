@@ -4,10 +4,10 @@ import 'dart:io';
 import 'package:clubnahuelmosse/common/config.dart';
 import 'package:clubnahuelmosse/features/session/data/firebase.dart';
 import 'package:clubnahuelmosse/main.dart' as app;
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// A value only this test uses: the scenarios assert on their own data.

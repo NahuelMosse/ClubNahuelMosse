@@ -10,8 +10,8 @@ import 'package:clubnahuelmosse/common/member_profile.dart';
 import 'package:clubnahuelmosse/common/sport_tile.dart';
 import 'package:clubnahuelmosse/theme/theme.dart';
 import 'package:clubnahuelmosse/theme/tokens.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../support/mount.dart';
 

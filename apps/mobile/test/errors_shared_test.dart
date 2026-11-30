@@ -7,10 +7,10 @@ import 'package:clubnahuelmosse/common/error_dialog.dart';
 import 'package:clubnahuelmosse/features/session/domain/profile.dart';
 import 'package:clubnahuelmosse/features/session/presentation/access_denied_screen.dart';
 import 'package:clubnahuelmosse/theme/theme.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'support/admin.dart';
 import 'support/mount.dart';

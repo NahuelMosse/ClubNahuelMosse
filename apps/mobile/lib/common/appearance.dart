@@ -1,6 +1,6 @@
 // kit-boundary: the app-wide widget kit, shared by every feature.
 // kit-shape: a widget with its private parts kept together.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// The light or dark mode of the whole app. It is saved on the device, so it survives

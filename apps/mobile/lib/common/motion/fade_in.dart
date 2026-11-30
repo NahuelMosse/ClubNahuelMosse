@@ -3,7 +3,7 @@
 // kit-shape: the widget, its State and the delayed curve are a single Flutter piece
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'timings.dart';
 

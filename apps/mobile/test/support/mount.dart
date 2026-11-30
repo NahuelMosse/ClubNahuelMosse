@@ -8,7 +8,6 @@ import 'package:clubnahuelmosse/api/api_client.dart';
 import 'package:clubnahuelmosse/features/home/presentation/home_screen.dart';
 import 'package:clubnahuelmosse/features/bookings/presentation/bookings.dart';
 import 'package:clubnahuelmosse/features/bookings/data/bookings_api.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:clubnahuelmosse/common/app_language.dart';
 import 'package:clubnahuelmosse/l10n/app_localizations.dart';
@@ -23,6 +22,7 @@ import 'package:clubnahuelmosse/features/session/presentation/login_screen.dart'
 import 'package:clubnahuelmosse/features/session/presentation/session.dart';
 import 'package:clubnahuelmosse/features/spaces/presentation/spaces.dart';
 import 'package:clubnahuelmosse/features/venues/presentation/venues.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The login notice when the credentials are rejected, in Spanish.
 const invalidCredentialsMessage =
@@ -179,6 +179,14 @@ Future<void> loadFonts() async {
       loader.addFont(rootBundle.load(file));
     }
     await loader.load();
+  }
+  if (TestWidgetsFlutterBinding.instance.inTest) {
+    // The fonts-changed message arrives after load() returns and schedules a frame: let it
+    // arrive and run that frame, or the test ends with a pending callback.
+    await TestWidgetsFlutterBinding.instance.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 20)),
+    );
+    await TestWidgetsFlutterBinding.instance.pump();
   }
 }
 

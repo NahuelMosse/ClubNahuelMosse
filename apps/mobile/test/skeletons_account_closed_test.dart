@@ -10,8 +10,8 @@ import 'package:clubnahuelmosse/features/session/domain/profile.dart';
 import 'package:clubnahuelmosse/features/session/presentation/session.dart';
 import 'package:clubnahuelmosse/features/users/presentation/profile_card.dart';
 import 'package:clubnahuelmosse/features/users/presentation/profile_header.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'my_bookings_test.dart' show bookingJson;
 import 'notifications_test.dart'

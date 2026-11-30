@@ -8,9 +8,7 @@ import '../domain/venue_exceptions.dart';
 
 /// The venues of the club, read, created and edited in the API with the open session.
 class VenuesRepository {
-  VenuesRepository({required ApiClient api, required TokenSource session})
-    : _api = api,
-      _session = session;
+  VenuesRepository({required this._api, required this._session});
 
   final ApiClient _api;
   final TokenSource _session;

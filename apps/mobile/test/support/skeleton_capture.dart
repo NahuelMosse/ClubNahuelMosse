@@ -4,8 +4,8 @@ import 'package:clubnahuelmosse/common/appearance.dart';
 import 'package:clubnahuelmosse/common/clock.dart';
 import 'package:clubnahuelmosse/features/notifications/presentation/notification_center.dart';
 import 'package:clubnahuelmosse/features/session/presentation/session.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'held_api.dart';
 import 'mount.dart';

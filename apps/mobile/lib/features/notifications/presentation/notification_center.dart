@@ -22,12 +22,11 @@ import '../domain/notification_system.dart';
 class NotificationCenter extends ChangeNotifier {
   NotificationCenter({
     required NotificationsRepository notifications,
-    required Session session,
+    required this._session,
     required this.system,
     this.every = const Duration(seconds: 20),
     this.now = DateTime.now,
-  }) : _repository = notifications,
-       _session = session {
+  }) : _repository = notifications {
     _session.addListener(_onSessionChanged);
     _session.onClose.add(_unregisterDevice);
     _session.onExit.add(_forgetToken);

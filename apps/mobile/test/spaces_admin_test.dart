@@ -10,9 +10,9 @@ import 'package:clubnahuelmosse/features/spaces/domain/space.dart';
 import 'package:clubnahuelmosse/features/spaces/presentation/space_texts.dart';
 import 'package:clubnahuelmosse/features/spaces/presentation/spaces.dart';
 import 'package:clubnahuelmosse/l10n/app_localizations.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
+import 'package:material_ui/material_ui.dart';
 
 import 'support/admin.dart';
 import 'support/mount.dart';

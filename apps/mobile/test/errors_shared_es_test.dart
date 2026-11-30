@@ -4,9 +4,9 @@ import 'package:clubnahuelmosse/common/error_dialog.dart';
 import 'package:clubnahuelmosse/features/session/presentation/access_denied_screen.dart';
 import 'package:clubnahuelmosse/l10n/app_localizations.dart';
 import 'package:clubnahuelmosse/theme/theme.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'support/mount.dart';
 

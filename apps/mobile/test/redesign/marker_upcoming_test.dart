@@ -5,8 +5,8 @@ import 'package:clubnahuelmosse/features/home/presentation/home_screen.dart';
 import 'package:clubnahuelmosse/features/bookings/presentation/bookings.dart';
 import 'package:clubnahuelmosse/features/bookings/data/bookings_api.dart';
 import 'package:clubnahuelmosse/theme/theme.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart' hide testWidgets;
+import 'package:material_ui/material_ui.dart';
 
 import '../support/mount.dart';
 import '../support/fixed_clock.dart';

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The dark gradient at the top of the photo, so the greeting can be read.
 class HeroVeil extends StatelessWidget {

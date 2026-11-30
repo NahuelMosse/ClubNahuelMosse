@@ -9,10 +9,10 @@ import 'package:clubnahuelmosse/features/admin/presentation/admin_panel_screen.d
 import 'package:clubnahuelmosse/api/api_client.dart';
 import 'package:clubnahuelmosse/common/skeleton.dart';
 import 'package:clubnahuelmosse/theme/theme.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../support/admin.dart';
 import '../support/mount.dart';

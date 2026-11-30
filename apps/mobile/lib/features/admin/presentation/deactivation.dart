@@ -1,6 +1,6 @@
 // kit-boundary: uses the domain types of another feature directly; features export no public index yet.
-import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../common/error_dialog.dart';
 import '../../session/presentation/load_failure.dart';
@@ -57,9 +57,8 @@ Future<void> deactivate(
     }
     switch (result) {
       case DeactivationResult.done:
-        ScaffoldMessenger.of(
-          context,
-        ).showSnackBar(SnackBar(content: Text(success)));
+        ScaffoldMessenger.of(context)
+            .showSnackBar(SnackBar(content: Text(success)));
         if (returnTo case final route?) context.go(route);
         return;
       case DeactivationResult.gone:
