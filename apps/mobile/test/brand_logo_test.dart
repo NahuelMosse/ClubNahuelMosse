@@ -81,7 +81,7 @@ void main() {
         expect(find.bySemanticsLabel('Court Booking'), findsOneWidget);
         expect(find.byTooltip('Show password'), findsOneWidget);
 
-        await tester.enterText(find.bySemanticsLabel('Email'), 'a@b.com');
+        await tester.enterText(find.bySemanticsLabel('Email'), 'ana@example.com');
         await tester.enterText(find.bySemanticsLabel('Password'), 'Mala1234');
         await tester.tap(find.text('SIGN IN'));
         await tester.pumpAndSettle();
