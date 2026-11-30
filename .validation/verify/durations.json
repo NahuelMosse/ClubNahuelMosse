@@ -1,0 +1,5 @@
+{
+ "node .claude/tools/attack.mjs --json --no-ambient --read \"/health\"": 0.12,
+ "npx -y eslint@9 --no-config-lookup --rule {\"no-unused-vars\":\"error\"} tests/brand.test.mjs": 0.42,
+ "node --test --test-force-exit tests/*.test.mjs docs-site/tests/*.test.mjs": 1.36
+}

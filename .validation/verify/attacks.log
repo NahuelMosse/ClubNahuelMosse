@@ -1,0 +1,40 @@
+pass          404   [paths] GET // (double slash)
+pass          404   [paths] GET /% (broken percent-encoding in the path)
+pass          404   [paths] GET /?pct=%FF% (broken percent-encoding in the query)
+pass          404   [paths] GET //health (double slash)
+pass          404   [paths] GET /health/% (broken percent-encoding in the path)
+pass          200   [paths] GET /health?pct=%FF% (broken percent-encoding in the query)
+NOT RUN       -     [paths] path parameter probes (huge number, letters, invalid UUID)
+                    expected: -
+                    evidence: no item route is known: pass --item-path "/items/{id}" or have the create answer a Location
+                    id: not-run:path-params:GET {item}
+FAIL low      405   [paths] HEAD /health
+                    expected: HEAD answered like GET without the body (RFC 9110 9.1)
+                    id: head-unsupported:head:HEAD /health
+pass          405   [paths] OPTIONS /health
+pass          404   [paths] GET /.git/config (file the app must not serve)
+pass          404   [paths] GET /.env (file the app must not serve)
+pass          404   [paths] GET /package.json (file the app must not serve)
+pass          404   [paths] GET /../../etc/passwd (file the app must not serve)
+pass          404   [paths] GET /%2e%2e/%2e%2e/etc/passwd (file the app must not serve)
+pass          404   [paths] GET /..%5c..%5cwindows/win.ini (file the app must not serve)
+pass          404   [paths] GET /.claude/settings.json (file the app must not serve)
+pass          404   [paths] GET /specs/.current (file the app must not serve)
+pass          404   [paths] GET /specs/BRAND-01-court-booking/card.md (file the app must not serve)
+pass          404   [paths] GET /design/line.md (file the app must not serve)
+pass          400   [parser] raw: GARBAGE request line
+pass          400   [parser] raw: non-ASCII bytes in the request path
+pass          404   [parser] raw: 20 KB header
+pass          400   [parser] raw: conflicting Content-Length and Transfer-Encoding
+pass          all   [origin] no legitimate response sets Set-Cookie or asks WWW-Authenticate
+pass          200   [origin] GET /health legitimate request
+info          200   [host] GET /health with a foreign Host
+                    expected: 4xx (421): the Host is not this app
+                    evidence: answered 200 to Host: attacker.example; a finding only with --strict-host
+                    id: info:foreign-host:GET /health
+warning: the ignore "not-run:no-credentials" matched nothing
+warning: the ignore "not-run:idor" matched nothing
+
+24 probes run - 1 findings (critical 0, high 0, medium 0, low 1) - 0 suppressed - 1 not run - 1 info
+attack: exit 1 in 0.0 min
+attacks: exit 1 in 0 min
