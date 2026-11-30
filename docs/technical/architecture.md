@@ -1,4 +1,4 @@
-# Architecture · ClubNahuelMosse
+# Architecture · Court Booking
 
 How the app is built: the pieces, how they talk to each other, the main flows and the decisions that explain the shape of
 the code. To locate a file, [`code-map.md`](code-map.md). For the data model column by column, the threats, the secrets

@@ -1,9 +1,9 @@
-import 'package:clubnahuelmosse/api/api_client.dart';
-import 'package:clubnahuelmosse/app.dart';
-import 'package:clubnahuelmosse/common/appearance.dart';
-import 'package:clubnahuelmosse/common/clock.dart';
-import 'package:clubnahuelmosse/features/notifications/presentation/notification_center.dart';
-import 'package:clubnahuelmosse/features/session/presentation/session.dart';
+import 'package:court_booking/api/api_client.dart';
+import 'package:court_booking/app.dart';
+import 'package:court_booking/common/appearance.dart';
+import 'package:court_booking/common/clock.dart';
+import 'package:court_booking/features/notifications/presentation/notification_center.dart';
+import 'package:court_booking/features/session/presentation/session.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

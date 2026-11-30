@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:clubnahuelmosse/features/bookings/domain/booking_status.dart';
+import 'package:court_booking/features/bookings/domain/booking_status.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 Iterable<File> _dartFiles(String dir) => Directory(dir).existsSync()

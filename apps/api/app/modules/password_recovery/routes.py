@@ -117,8 +117,8 @@ _LINK_PAGE = f"""<!doctype html>
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ClubNahuelMosse</title>
-<p>Opening the ClubNahuelMosse app…</p>
+<title>Court Booking</title>
+<p>Opening the Court Booking app…</p>
 <p>If it does not open, open this email on the phone that has the app installed.</p>
 <script>{_LINK_SCRIPT}</script>
 </html>

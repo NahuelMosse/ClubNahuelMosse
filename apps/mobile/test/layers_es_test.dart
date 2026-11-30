@@ -1,6 +1,6 @@
 import 'dart:io';
 
-import 'package:clubnahuelmosse/features/users/domain/registration_rules.dart';
+import 'package:court_booking/features/users/domain/registration_rules.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 final _import = RegExp(
@@ -17,8 +17,8 @@ List<String> _imports(File file) {
       .join('lib/');
   return [
     for (final m in _import.allMatches(file.readAsStringSync()))
-      if (m[1]!.startsWith('package:clubnahuelmosse/'))
-        m[1]!.substring('package:clubnahuelmosse/'.length)
+      if (m[1]!.startsWith('package:court_booking/'))
+        m[1]!.substring('package:court_booking/'.length)
       else if (m[1]!.contains(':'))
         m[1]!
       else

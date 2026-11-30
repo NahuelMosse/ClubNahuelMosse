@@ -1,10 +1,10 @@
-import 'package:clubnahuelmosse/features/bookings/domain/search_rules.dart';
-import 'package:clubnahuelmosse/features/bookings/presentation/search_problem_texts.dart';
-import 'package:clubnahuelmosse/features/spaces/domain/space.dart';
-import 'package:clubnahuelmosse/features/spaces/presentation/space_texts.dart';
-import 'package:clubnahuelmosse/features/venues/domain/venue.dart';
-import 'package:clubnahuelmosse/features/venues/presentation/venue_texts.dart';
-import 'package:clubnahuelmosse/l10n/app_localizations.dart';
+import 'package:court_booking/features/bookings/domain/search_rules.dart';
+import 'package:court_booking/features/bookings/presentation/search_problem_texts.dart';
+import 'package:court_booking/features/spaces/domain/space.dart';
+import 'package:court_booking/features/spaces/presentation/space_texts.dart';
+import 'package:court_booking/features/venues/domain/venue.dart';
+import 'package:court_booking/features/venues/presentation/venue_texts.dart';
+import 'package:court_booking/l10n/app_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:intl/date_symbol_data_local.dart';
 import 'package:material_ui/material_ui.dart';

@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:clubnahuelmosse/features/notifications/domain/notification_kind.dart';
-import 'package:clubnahuelmosse/features/notifications/domain/notification_system.dart';
-import 'package:clubnahuelmosse/features/notifications/presentation/notification_center.dart';
-import 'package:clubnahuelmosse/features/notifications/presentation/notifications_screen.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/features/notifications/domain/notification_kind.dart';
+import 'package:court_booking/features/notifications/domain/notification_system.dart';
+import 'package:court_booking/features/notifications/presentation/notification_center.dart';
+import 'package:court_booking/features/notifications/presentation/notifications_screen.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

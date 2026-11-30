@@ -1,4 +1,4 @@
-# ClubNahuelMosse Constitution
+# Court Booking Constitution
 
 ## Core Principles
 
@@ -31,7 +31,7 @@ guardan aunque todavía ninguna pantalla los muestre. Las bajas no borran el his
 
 - App móvil en Flutter (`apps/mobile/`); API REST en Python con FastAPI y OpenAPI (`apps/api/`);
   PostgreSQL; Firebase para autenticación y notificaciones push; API y base desplegadas en la nube.
-- Nombre de la app y del repositorio: `ClubNahuelMosse`.
+- Nombre de la app y del repositorio: `Court Booking`.
 - Cada proyecto tiene su README con configuración, ejecución y despliegue.
 - Comandos y convenciones de tests: `.claude/STACK.md`.
 - Sin secretos en el repositorio: `.env` fuera de git, `.env.example` versionado.

@@ -12,7 +12,7 @@ test("the site's home page shows the README's logo and screenshots under its own
   assert.equal(copied.status, 0, copied.stderr);
 
   const home = readFileSync(join(site, 'docs', 'intro.md'), 'utf8');
-  assert.match(home, /^title: "?ClubNahuelMosse"?$/m);
+  assert.match(home, /^title: "?Court Booking"?$/m);
 
   const sources = [...home.matchAll(/<img src="([^"]+)"/g)].map((match) => match[1]);
   assert.equal(sources.length, 5, 'the logo and four screenshots');

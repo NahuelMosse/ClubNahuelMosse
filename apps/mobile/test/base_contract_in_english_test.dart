@@ -1,4 +1,4 @@
-import 'package:clubnahuelmosse/common/field_errors.dart';
+import 'package:court_booking/common/field_errors.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

@@ -1,4 +1,4 @@
-# ClubNahuelMosse — mobile app
+# Court Booking — mobile app
 
 Flutter app to book sports spaces. It connects to the API in `apps/api` and uses Firebase
 Authentication to sign in and Firebase Cloud Messaging for notifications. It is built for Android
@@ -29,7 +29,7 @@ arrives through `--dart-define` when running or building.
 | `NOTIFICATION_POLL_SECONDS` | How often, in seconds, the open app polls for new notifications (20 by default; 2 with the Auth emulator) |
 
 The Android `applicationId` is `ar.edu.unimoron.clubnahuelmosse` and the name on the device is
-`ClubNahuelMosse`. The icon comes from `assets/icono/icono.png`; if the image changes, regenerate it
+`Court Booking`. The icon comes from `assets/icono/icono.png`; if the image changes, regenerate it
 with `dart run flutter_launcher_icons`.
 
 ## Run

@@ -1,9 +1,9 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:clubnahuelmosse/features/bookings/domain/booking_status.dart';
-import 'package:clubnahuelmosse/features/notifications/domain/notification_kind.dart';
-import 'package:clubnahuelmosse/features/session/domain/role.dart';
+import 'package:court_booking/features/bookings/domain/booking_status.dart';
+import 'package:court_booking/features/notifications/domain/notification_kind.dart';
+import 'package:court_booking/features/session/domain/role.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 // The interface words of each value live in the .arb files (ENG-19): the Spanish catalog

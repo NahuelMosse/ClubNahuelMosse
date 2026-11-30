@@ -1,17 +1,17 @@
-import 'package:clubnahuelmosse/features/spaces/data/spaces_repository.dart';
+import 'package:court_booking/features/spaces/data/spaces_repository.dart';
 import 'dart:async';
 import 'dart:convert';
 
-import 'package:clubnahuelmosse/features/admin/data/booking_history_api.dart';
-import 'package:clubnahuelmosse/features/admin/domain/history_filters.dart';
-import 'package:clubnahuelmosse/features/admin/data/booking_history_json.dart';
-import 'package:clubnahuelmosse/features/admin/domain/booking_history_entry.dart';
-import 'package:clubnahuelmosse/features/admin/domain/pending_panel_filters.dart';
-import 'package:clubnahuelmosse/features/admin/presentation/booking_detail_screen.dart';
-import 'package:clubnahuelmosse/features/admin/presentation/booking_filters_screen.dart';
-import 'package:clubnahuelmosse/api/api_client.dart';
-import 'package:clubnahuelmosse/common/button.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/features/admin/data/booking_history_api.dart';
+import 'package:court_booking/features/admin/domain/history_filters.dart';
+import 'package:court_booking/features/admin/data/booking_history_json.dart';
+import 'package:court_booking/features/admin/domain/booking_history_entry.dart';
+import 'package:court_booking/features/admin/domain/pending_panel_filters.dart';
+import 'package:court_booking/features/admin/presentation/booking_detail_screen.dart';
+import 'package:court_booking/features/admin/presentation/booking_filters_screen.dart';
+import 'package:court_booking/api/api_client.dart';
+import 'package:court_booking/common/button.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
@@ -19,8 +19,8 @@ import 'package:material_ui/material_ui.dart';
 
 import '../support/admin.dart';
 import '../support/mount.dart';
-import 'package:clubnahuelmosse/features/spaces/domain/space.dart';
-import 'package:clubnahuelmosse/features/spaces/presentation/spaces.dart';
+import 'package:court_booking/features/spaces/domain/space.dart';
+import 'package:court_booking/features/spaces/presentation/spaces.dart';
 
 String _booking({
   bool voidable = true,

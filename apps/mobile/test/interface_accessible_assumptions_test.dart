@@ -1,9 +1,9 @@
 import 'package:clock/clock.dart';
-import 'package:clubnahuelmosse/common/button.dart';
-import 'package:clubnahuelmosse/common/clock.dart';
-import 'package:clubnahuelmosse/common/date_format.dart';
-import 'package:clubnahuelmosse/common/price_format.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/common/button.dart';
+import 'package:court_booking/common/clock.dart';
+import 'package:court_booking/common/date_format.dart';
+import 'package:court_booking/common/price_format.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

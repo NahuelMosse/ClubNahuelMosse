@@ -1,7 +1,7 @@
 [project]
 name = "clubnahuelmosse-api"
 version = "0.1.0"
-description = "API REST de ClubNahuelMosse"
+description = "API REST de Court Booking"
 requires-python = ">=3.12"
 dependencies = [
     "fastapi>=0.115",

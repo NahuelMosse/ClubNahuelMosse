@@ -1,5 +1,5 @@
-name: clubnahuelmosse
-description: "ClubNahuelMosse: reservas de espacios deportivos."
+name: court_booking
+description: "Court Booking: reservas de espacios deportivos."
 publish_to: 'none'
 version: 0.1.0+1
 

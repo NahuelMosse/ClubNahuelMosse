@@ -40,9 +40,9 @@ async def _lifespan(_: FastAPI) -> AsyncIterator[None]:
 
 def create_app() -> FastAPI:
     app = DocumentedApp(
-        title="ClubNahuelMosse API",
+        title="Court Booking API",
         version=config.version,
-        description="Sports space booking API of ClubNahuelMosse.",
+        description="Sports space booking API of Court Booking.",
         lifespan=_lifespan,
     )
     app.add_middleware(BodyLimit)

@@ -2,19 +2,19 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:ui' show Tristate;
 
-import 'package:clubnahuelmosse/api/api_client.dart';
-import 'package:clubnahuelmosse/features/notifications/data/notifications_repository.dart';
-import 'package:clubnahuelmosse/features/notifications/domain/app_notification.dart';
-import 'package:clubnahuelmosse/features/notifications/domain/notification_kind.dart';
-import 'package:clubnahuelmosse/features/notifications/domain/notification_system.dart';
-import 'package:clubnahuelmosse/features/notifications/presentation/arrival_text.dart';
-import 'package:clubnahuelmosse/features/notifications/presentation/notice_panel.dart';
-import 'package:clubnahuelmosse/features/notifications/presentation/notification_center.dart';
-import 'package:clubnahuelmosse/features/notifications/presentation/notifications_screen.dart';
-import 'package:clubnahuelmosse/features/session/data/session_repository.dart';
-import 'package:clubnahuelmosse/features/session/presentation/session.dart';
-import 'package:clubnahuelmosse/l10n/app_localizations.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/api/api_client.dart';
+import 'package:court_booking/features/notifications/data/notifications_repository.dart';
+import 'package:court_booking/features/notifications/domain/app_notification.dart';
+import 'package:court_booking/features/notifications/domain/notification_kind.dart';
+import 'package:court_booking/features/notifications/domain/notification_system.dart';
+import 'package:court_booking/features/notifications/presentation/arrival_text.dart';
+import 'package:court_booking/features/notifications/presentation/notice_panel.dart';
+import 'package:court_booking/features/notifications/presentation/notification_center.dart';
+import 'package:court_booking/features/notifications/presentation/notifications_screen.dart';
+import 'package:court_booking/features/session/data/session_repository.dart';
+import 'package:court_booking/features/session/presentation/session.dart';
+import 'package:court_booking/l10n/app_localizations.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
@@ -326,9 +326,9 @@ void main() {
 
       expect(find.text('HOY'), findsOneWidget);
       expect(find.text('AYER'), findsOneWidget);
-      expect(find.text('CLUBNAHUELMOSSE · HACE 2 MIN'), findsOneWidget);
-      expect(find.text('CLUBNAHUELMOSSE · HACE 3 H'), findsOneWidget);
-      expect(find.text('CLUBNAHUELMOSSE · AYER'), findsOneWidget);
+      expect(find.text('COURT BOOKING · HACE 2 MIN'), findsOneWidget);
+      expect(find.text('COURT BOOKING · HACE 3 H'), findsOneWidget);
+      expect(find.text('COURT BOOKING · AYER'), findsOneWidget);
       expect(
         find.bySemanticsLabel(
           'Tu reserva es en 1 hora. Fútbol 5 · Sede Morón · 21:00 – 22:00. '

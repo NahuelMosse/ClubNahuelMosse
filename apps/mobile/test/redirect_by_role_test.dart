@@ -1,6 +1,6 @@
-import 'package:clubnahuelmosse/features/session/domain/profile.dart';
-import 'package:clubnahuelmosse/features/session/domain/role.dart';
-import 'package:clubnahuelmosse/redirect.dart';
+import 'package:court_booking/features/session/domain/profile.dart';
+import 'package:court_booking/features/session/domain/role.dart';
+import 'package:court_booking/redirect.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 Profile _profile(Role role) => Profile(

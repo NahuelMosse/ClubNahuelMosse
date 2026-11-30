@@ -1,5 +1,5 @@
-import 'package:clubnahuelmosse/features/bookings/presentation/date_strip.dart';
-import 'package:clubnahuelmosse/features/bookings/presentation/selectable_frame.dart';
+import 'package:court_booking/features/bookings/presentation/date_strip.dart';
+import 'package:court_booking/features/bookings/presentation/selectable_frame.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

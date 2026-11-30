@@ -1,10 +1,10 @@
-import 'package:clubnahuelmosse/common/pending_booking.dart';
-import 'package:clubnahuelmosse/features/session/data/session_repository.dart';
-import 'package:clubnahuelmosse/features/session/domain/session_exceptions.dart';
-import 'package:clubnahuelmosse/features/session/presentation/login_background.dart';
-import 'package:clubnahuelmosse/features/session/presentation/login_screen.dart';
-import 'package:clubnahuelmosse/features/session/presentation/session.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/common/pending_booking.dart';
+import 'package:court_booking/features/session/data/session_repository.dart';
+import 'package:court_booking/features/session/domain/session_exceptions.dart';
+import 'package:court_booking/features/session/presentation/login_background.dart';
+import 'package:court_booking/features/session/presentation/login_screen.dart';
+import 'package:court_booking/features/session/presentation/session.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

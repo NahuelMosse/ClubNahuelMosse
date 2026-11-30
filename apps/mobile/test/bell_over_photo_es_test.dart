@@ -1,6 +1,6 @@
-import 'package:clubnahuelmosse/features/notifications/presentation/bell_button.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
-import 'package:clubnahuelmosse/theme/tokens.dart';
+import 'package:court_booking/features/notifications/presentation/bell_button.dart';
+import 'package:court_booking/theme/theme.dart';
+import 'package:court_booking/theme/tokens.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

@@ -1,18 +1,18 @@
-import 'package:clubnahuelmosse/features/spaces/data/spaces_repository.dart';
-import 'package:clubnahuelmosse/features/venues/data/venues_repository.dart';
-import 'package:clubnahuelmosse/common/club_timezone.dart';
-import 'package:clubnahuelmosse/features/home/presentation/home_greeting.dart';
-import 'package:clubnahuelmosse/common/marker.dart';
-import 'package:clubnahuelmosse/features/home/presentation/home_screen.dart';
-import 'package:clubnahuelmosse/features/bookings/presentation/bookings.dart';
-import 'package:clubnahuelmosse/features/bookings/data/bookings_api.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/features/spaces/data/spaces_repository.dart';
+import 'package:court_booking/features/venues/data/venues_repository.dart';
+import 'package:court_booking/common/club_timezone.dart';
+import 'package:court_booking/features/home/presentation/home_greeting.dart';
+import 'package:court_booking/common/marker.dart';
+import 'package:court_booking/features/home/presentation/home_screen.dart';
+import 'package:court_booking/features/bookings/presentation/bookings.dart';
+import 'package:court_booking/features/bookings/data/bookings_api.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'support/mount.dart';
-import 'package:clubnahuelmosse/features/spaces/presentation/spaces.dart';
-import 'package:clubnahuelmosse/features/venues/presentation/venues.dart';
+import 'package:court_booking/features/spaces/presentation/spaces.dart';
+import 'package:court_booking/features/venues/presentation/venues.dart';
 
 Finder _inMarker(String text) =>
     find.descendant(of: find.byType(AppMarker), matching: find.text(text));

@@ -1,7 +1,7 @@
 import 'dart:convert';
 
-import 'package:clubnahuelmosse/api/api_client.dart';
-import 'package:clubnahuelmosse/features/bookings/presentation/my_bookings_screen.dart';
+import 'package:court_booking/api/api_client.dart';
+import 'package:court_booking/features/bookings/presentation/my_bookings_screen.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:http/http.dart' as http;

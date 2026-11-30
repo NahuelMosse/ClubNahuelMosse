@@ -1,8 +1,8 @@
-import 'package:clubnahuelmosse/app.dart';
-import 'package:clubnahuelmosse/common/appearance.dart';
-import 'package:clubnahuelmosse/common/avatar.dart';
-import 'package:clubnahuelmosse/features/users/presentation/my_profile_screen.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/app.dart';
+import 'package:court_booking/common/appearance.dart';
+import 'package:court_booking/common/avatar.dart';
+import 'package:court_booking/features/users/presentation/my_profile_screen.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';

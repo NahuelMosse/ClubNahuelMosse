@@ -1,5 +1,5 @@
-import 'package:clubnahuelmosse/common/sport_tile.dart';
-import 'package:clubnahuelmosse/features/bookings/presentation/space_search_screen.dart';
+import 'package:court_booking/common/sport_tile.dart';
+import 'package:court_booking/features/bookings/presentation/space_search_screen.dart';
 import 'package:flutter_test/flutter_test.dart' hide testWidgets;
 import 'package:material_ui/material_ui.dart';
 

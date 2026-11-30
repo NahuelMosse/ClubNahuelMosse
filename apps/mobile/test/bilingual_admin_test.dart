@@ -1,6 +1,6 @@
-import 'package:clubnahuelmosse/features/admin/domain/outside_hours.dart';
-import 'package:clubnahuelmosse/features/admin/presentation/outside_hours_message.dart';
-import 'package:clubnahuelmosse/l10n/app_localizations.dart';
+import 'package:court_booking/features/admin/domain/outside_hours.dart';
+import 'package:court_booking/features/admin/presentation/outside_hours_message.dart';
+import 'package:court_booking/l10n/app_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

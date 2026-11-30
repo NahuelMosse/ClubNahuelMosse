@@ -14,7 +14,7 @@ from app.shared.message import Message
 email_log = logging.getLogger("clubnahuelmosse.email")
 
 BREVO_URL = "https://api.brevo.com/v3/smtp/email"
-SENDER_NAME = "Club Nahuel Mosse"
+SENDER_NAME = "Court Booking"
 
 
 def _to_outbox(message: Message) -> None:

@@ -4,7 +4,7 @@
 import 'dart:io';
 import 'dart:ui' as ui;
 
-import 'package:clubnahuelmosse/common/logo_mark.dart';
+import 'package:court_booking/common/logo_mark.dart';
 import 'package:flutter/painting.dart';
 import 'package:flutter_test/flutter_test.dart';
 

@@ -1,5 +1,5 @@
-import 'package:clubnahuelmosse/common/dates.dart';
-import 'package:clubnahuelmosse/features/notifications/domain/app_notification.dart';
+import 'package:court_booking/common/dates.dart';
+import 'package:court_booking/features/notifications/domain/app_notification.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

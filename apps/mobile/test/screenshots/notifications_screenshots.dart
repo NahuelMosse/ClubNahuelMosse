@@ -1,6 +1,6 @@
-import 'package:clubnahuelmosse/features/notifications/presentation/notice_panel.dart';
-import 'package:clubnahuelmosse/features/notifications/presentation/notifications_screen.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/features/notifications/presentation/notice_panel.dart';
+import 'package:court_booking/features/notifications/presentation/notifications_screen.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart' hide testWidgets;
 import 'package:material_ui/material_ui.dart';
 

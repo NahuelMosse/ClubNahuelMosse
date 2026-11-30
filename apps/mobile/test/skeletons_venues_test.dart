@@ -1,11 +1,11 @@
-import 'package:clubnahuelmosse/app.dart';
-import 'package:clubnahuelmosse/common/appearance.dart';
-import 'package:clubnahuelmosse/common/card_frame.dart';
-import 'package:clubnahuelmosse/common/selectable_chip.dart';
-import 'package:clubnahuelmosse/features/venues/presentation/space_card_skeleton.dart';
-import 'package:clubnahuelmosse/features/venues/presentation/venue_card.dart';
-import 'package:clubnahuelmosse/features/venues/presentation/venue_card_skeleton.dart';
-import 'package:clubnahuelmosse/features/venues/presentation/venue_skeleton.dart';
+import 'package:court_booking/app.dart';
+import 'package:court_booking/common/appearance.dart';
+import 'package:court_booking/common/card_frame.dart';
+import 'package:court_booking/common/selectable_chip.dart';
+import 'package:court_booking/features/venues/presentation/space_card_skeleton.dart';
+import 'package:court_booking/features/venues/presentation/venue_card.dart';
+import 'package:court_booking/features/venues/presentation/venue_card_skeleton.dart';
+import 'package:court_booking/features/venues/presentation/venue_skeleton.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

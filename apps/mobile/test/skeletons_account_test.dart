@@ -1,19 +1,19 @@
 import 'dart:async';
 
-import 'package:clubnahuelmosse/app.dart';
-import 'package:clubnahuelmosse/common/appearance.dart';
-import 'package:clubnahuelmosse/common/bottom_bar.dart';
-import 'package:clubnahuelmosse/common/skeleton.dart';
-import 'package:clubnahuelmosse/common/sport_tile.dart';
-import 'package:clubnahuelmosse/features/bookings/presentation/booking_card.dart';
-import 'package:clubnahuelmosse/features/home/presentation/home_shortcut.dart';
-import 'package:clubnahuelmosse/features/notifications/data/notifications_repository.dart';
-import 'package:clubnahuelmosse/features/notifications/presentation/notice_card.dart';
-import 'package:clubnahuelmosse/features/notifications/presentation/notification_center.dart';
-import 'package:clubnahuelmosse/features/session/domain/profile.dart';
-import 'package:clubnahuelmosse/features/session/presentation/session.dart';
-import 'package:clubnahuelmosse/features/users/presentation/profile_card.dart';
-import 'package:clubnahuelmosse/features/users/presentation/profile_header.dart';
+import 'package:court_booking/app.dart';
+import 'package:court_booking/common/appearance.dart';
+import 'package:court_booking/common/bottom_bar.dart';
+import 'package:court_booking/common/skeleton.dart';
+import 'package:court_booking/common/sport_tile.dart';
+import 'package:court_booking/features/bookings/presentation/booking_card.dart';
+import 'package:court_booking/features/home/presentation/home_shortcut.dart';
+import 'package:court_booking/features/notifications/data/notifications_repository.dart';
+import 'package:court_booking/features/notifications/presentation/notice_card.dart';
+import 'package:court_booking/features/notifications/presentation/notification_center.dart';
+import 'package:court_booking/features/session/domain/profile.dart';
+import 'package:court_booking/features/session/presentation/session.dart';
+import 'package:court_booking/features/users/presentation/profile_card.dart';
+import 'package:court_booking/features/users/presentation/profile_header.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

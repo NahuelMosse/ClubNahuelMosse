@@ -2,7 +2,7 @@ import { themes as prismThemes } from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 export default {
-  title: 'ClubNahuelMosse',
+  title: 'Court Booking',
   tagline: 'Documentation of the sports venue booking app',
   url: 'https://nahuelmosse.github.io',
   baseUrl: '/',
@@ -40,7 +40,7 @@ export default {
   themeConfig: {
     colorMode: { defaultMode: 'dark', respectPrefersColorScheme: true },
     navbar: {
-      title: 'ClubNahuelMosse',
+      title: 'Court Booking',
       items: [],
     },
     prism: {

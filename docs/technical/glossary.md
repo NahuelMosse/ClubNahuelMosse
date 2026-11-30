@@ -1,6 +1,6 @@
 # Code glossary
 
-The ClubNahuelMosse code is in English: modules, files, classes, functions, variables, comments, tables, columns, JSON fields and API routes. The texts the user sees are in English, the base language of the app, with a Spanish translation. This page fixes what each domain concept is called; a new name follows the same criterion. The first column of each table keeps the Spanish name it replaced.
+The Court Booking code is in English: modules, files, classes, functions, variables, comments, tables, columns, JSON fields and API routes. The texts the user sees are in English, the base language of the app, with a Spanish translation. This page fixes what each domain concept is called; a new name follows the same criterion. The first column of each table keeps the Spanish name it replaced.
 
 
 Criteria: `reserva`→`booking` (not reservation); `sede`→`venue`; `espacio`→`space` (the catalog includes golf); `tipo`→`kind`

@@ -1,27 +1,27 @@
-import 'package:clubnahuelmosse/features/venues/data/venues_repository.dart';
-import 'package:clubnahuelmosse/features/spaces/data/spaces_repository.dart';
-import 'package:clubnahuelmosse/features/session/data/session_repository.dart';
-import 'package:clubnahuelmosse/features/session/data/credentials.dart';
+import 'package:court_booking/features/venues/data/venues_repository.dart';
+import 'package:court_booking/features/spaces/data/spaces_repository.dart';
+import 'package:court_booking/features/session/data/session_repository.dart';
+import 'package:court_booking/features/session/data/credentials.dart';
 import 'dart:convert';
 
-import 'package:clubnahuelmosse/api/api_client.dart';
-import 'package:clubnahuelmosse/features/home/presentation/home_screen.dart';
-import 'package:clubnahuelmosse/features/bookings/presentation/bookings.dart';
-import 'package:clubnahuelmosse/features/bookings/data/bookings_api.dart';
+import 'package:court_booking/api/api_client.dart';
+import 'package:court_booking/features/home/presentation/home_screen.dart';
+import 'package:court_booking/features/bookings/presentation/bookings.dart';
+import 'package:court_booking/features/bookings/data/bookings_api.dart';
 import 'package:flutter/services.dart';
-import 'package:clubnahuelmosse/common/app_language.dart';
-import 'package:clubnahuelmosse/l10n/app_localizations.dart';
+import 'package:court_booking/common/app_language.dart';
+import 'package:court_booking/l10n/app_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
-import 'package:clubnahuelmosse/features/session/domain/profile.dart';
-import 'package:clubnahuelmosse/features/session/domain/role.dart';
-import 'package:clubnahuelmosse/features/session/domain/session_exceptions.dart';
-import 'package:clubnahuelmosse/common/pending_booking.dart';
-import 'package:clubnahuelmosse/features/session/presentation/login_screen.dart';
-import 'package:clubnahuelmosse/features/session/presentation/session.dart';
-import 'package:clubnahuelmosse/features/spaces/presentation/spaces.dart';
-import 'package:clubnahuelmosse/features/venues/presentation/venues.dart';
+import 'package:court_booking/features/session/domain/profile.dart';
+import 'package:court_booking/features/session/domain/role.dart';
+import 'package:court_booking/features/session/domain/session_exceptions.dart';
+import 'package:court_booking/common/pending_booking.dart';
+import 'package:court_booking/features/session/presentation/login_screen.dart';
+import 'package:court_booking/features/session/presentation/session.dart';
+import 'package:court_booking/features/spaces/presentation/spaces.dart';
+import 'package:court_booking/features/venues/presentation/venues.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// The login notice when the credentials are rejected, in Spanish.

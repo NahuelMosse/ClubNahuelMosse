@@ -1,12 +1,12 @@
 import 'dart:async';
 
-import 'package:clubnahuelmosse/api/api_client.dart';
-import 'package:clubnahuelmosse/app.dart';
-import 'package:clubnahuelmosse/common/appearance.dart';
-import 'package:clubnahuelmosse/common/error_dialog.dart';
-import 'package:clubnahuelmosse/features/session/domain/profile.dart';
-import 'package:clubnahuelmosse/features/session/presentation/access_denied_screen.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/api/api_client.dart';
+import 'package:court_booking/app.dart';
+import 'package:court_booking/common/appearance.dart';
+import 'package:court_booking/common/error_dialog.dart';
+import 'package:court_booking/features/session/domain/profile.dart';
+import 'package:court_booking/features/session/presentation/access_denied_screen.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';

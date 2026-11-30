@@ -1,4 +1,4 @@
-import 'package:clubnahuelmosse/features/bookings/data/booking_json.dart';
+import 'package:court_booking/features/bookings/data/booking_json.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 Map<String, Object?> _json({

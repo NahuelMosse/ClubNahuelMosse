@@ -1,12 +1,12 @@
-import 'package:clubnahuelmosse/features/spaces/data/spaces_repository.dart';
-import 'package:clubnahuelmosse/features/venues/data/venues_repository.dart';
+import 'package:court_booking/features/spaces/data/spaces_repository.dart';
+import 'package:court_booking/features/venues/data/venues_repository.dart';
 import 'dart:convert';
 
-import 'package:clubnahuelmosse/features/admin/data/booking_history_api.dart';
-import 'package:clubnahuelmosse/features/admin/domain/pending_panel_filters.dart';
-import 'package:clubnahuelmosse/features/admin/presentation/admin_panel_screen.dart';
-import 'package:clubnahuelmosse/api/api_client.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/features/admin/data/booking_history_api.dart';
+import 'package:court_booking/features/admin/domain/pending_panel_filters.dart';
+import 'package:court_booking/features/admin/presentation/admin_panel_screen.dart';
+import 'package:court_booking/api/api_client.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
@@ -16,8 +16,8 @@ import 'my_bookings_test.dart' show bookingJson;
 import 'support/admin.dart';
 import 'support/mount.dart';
 import 'support/user.dart';
-import 'package:clubnahuelmosse/features/spaces/presentation/spaces.dart';
-import 'package:clubnahuelmosse/features/venues/presentation/venues.dart';
+import 'package:court_booking/features/spaces/presentation/spaces.dart';
+import 'package:court_booking/features/venues/presentation/venues.dart';
 
 void main() {
   setUpAll(loadFonts);

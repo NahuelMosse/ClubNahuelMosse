@@ -1,8 +1,8 @@
-import 'package:clubnahuelmosse/features/session/presentation/account_card.dart';
+import 'package:court_booking/features/session/presentation/account_card.dart';
 import 'dart:io';
 
-import 'package:clubnahuelmosse/common/dates.dart';
-import 'package:clubnahuelmosse/theme/theme.dart';
+import 'package:court_booking/common/dates.dart';
+import 'package:court_booking/theme/theme.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

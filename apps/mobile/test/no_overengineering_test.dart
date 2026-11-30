@@ -1,8 +1,8 @@
 // ignore_for_file: unawaited_futures
 import 'dart:io';
 
-import 'package:clubnahuelmosse/api/api_client.dart';
-import 'package:clubnahuelmosse/common/unhandled_errors.dart';
+import 'package:court_booking/api/api_client.dart';
+import 'package:court_booking/common/unhandled_errors.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;

@@ -1,4 +1,4 @@
-import 'package:clubnahuelmosse/features/bookings/domain/search_rules.dart';
+import 'package:court_booking/features/bookings/domain/search_rules.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

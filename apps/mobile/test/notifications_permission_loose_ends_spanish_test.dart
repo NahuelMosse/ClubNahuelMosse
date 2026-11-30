@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:clubnahuelmosse/features/notifications/data/simulated_notification_system.dart';
-import 'package:clubnahuelmosse/features/notifications/presentation/fcm_notification_system.dart';
+import 'package:court_booking/features/notifications/data/simulated_notification_system.dart';
+import 'package:court_booking/features/notifications/presentation/fcm_notification_system.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
