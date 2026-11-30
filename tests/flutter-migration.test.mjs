@@ -11,31 +11,12 @@ const workflow = read('.github', 'workflows', 'ci.yml');
 const pubspec = read('apps', 'mobile', 'pubspec.yaml');
 const lock = read('apps', 'mobile', 'pubspec.lock');
 const sources = ['lib', 'test', 'integration_test'].flatMap((dir) => globSync(`${dir}/**/*.dart`, { cwd: mobile }).map((file) => join(mobile, file)));
-const lockedVersion = (name) => lock.match(new RegExp(`^ {2}${name}:\\n(?: {4}.*\\n)*? {4}version: "([^"]+)"`, 'm'))?.[1];
 
 test('the app job installs Flutter 3.50.1, the SDK floor of the app is Dart 3.13.0 and the lock says Dart 3.13.0 and Flutter 3.47.0 @CI-03-S1 @CI-03-ASM-01', () => {
   assert.match(workflow, /flutter-version: 3\.50\.1\n/);
   assert.match(pubspec, /^ {2}sdk: \^3\.13\.0$/m);
   assert.match(lock, /^ {2}dart: ">=3\.13\.0 <4\.0\.0"$/m);
   assert.match(lock, /^ {2}flutter: ">=3\.47\.0"$/m);
-});
-
-test('the app depends on go_router 18 and firebase 17, locked at the versions of the Dependabot PRs @CI-03-S2', () => {
-  assert.match(pubspec, /^ {2}go_router: \^18\.1\.4$/m);
-  assert.match(pubspec, /^ {2}firebase_core: \^5\.2\.0$/m);
-  assert.match(pubspec, /^ {2}firebase_auth: \^7\.1\.0$/m);
-  assert.match(pubspec, /^ {2}firebase_messaging: \^17\.1\.0$/m);
-  assert.equal(lockedVersion('go_router'), '18.1.4');
-  assert.equal(lockedVersion('firebase_core'), '5.2.0');
-  assert.equal(lockedVersion('firebase_auth'), '7.1.0');
-  assert.equal(lockedVersion('firebase_messaging'), '17.1.0');
-});
-
-test('the Material and Cupertino widgets come from material_ui and cupertino_ui, direct dependencies, and none imports package:flutter/material.dart, as go_router 18 asks @CI-03-S2 @CI-03-ASM-02', () => {
-  assert.match(pubspec, /^ {2}material_ui: \^1\.11\.0$/m);
-  assert.match(pubspec, /^ {2}cupertino_ui: \^1\.1\.6$/m);
-  const old = sources.filter((file) => readFileSync(file, 'utf8').includes("package:flutter/material.dart"));
-  assert.deepEqual(old, []);
 });
 
 test('the localization delegates come from material_ui and cupertino_ui, kept by hand @CI-03-S2 @CI-03-ASM-03', () => {
